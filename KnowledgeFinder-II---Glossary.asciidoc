@@ -1,0 +1,54 @@
+
+On this page you find the terms (and definitions) that should be used in
+the KnowledgeFinder II Project.
+
+[[KnowledgeFinderII-Glossary-Projects]]
+Projects
+~~~~~~~~
+
+[cols=",",]
+|============================================================
+|dataimport |everything concerning solr
+|dataimport.config |solr configuration
+|dataimport.utils |custom dataimport handler & transformer
+|webapp |erverything concering Lifray
+|webapp.webservice |lifray webservice to expose meta data
+|webapp.frontend |lifray frontend plugin to display meta data
+|webapp.theme |stlying of the liferay fontend (incl. plugin)
+|============================================================
+
+
+
+[[KnowledgeFinderII-Glossary-Filter]]
+Filter
+~~~~~~
+
+[cols=",",]
+|=======================================================================
+|FilterList |list of all filters used
+
+|FacetsFilter |filter using facets
+
+|FacetsFilterLable / FacetsLabel |name of the facets filter
+
+|FacetFilterLevel[n] / FacetLevel[n] |on facet of leven n, the highst
+level is 0
+|=======================================================================
+
+[[KnowledgeFinderII-Glossary-Document]]
+Document
+~~~~~~~~
+
+[cols=",",]
+|=======================================================================
+|Document |= File + MetaData
+
+|DocumentList |list of all documents
+
+|SearchResultList / ResultList |subset of documents; result of filtering
+/ searching
+
+|SearchResultListEntry / ResultListEntry |one document from the
+SearchResultList
+|=======================================================================
+

@@ -1,0 +1,36 @@
+This is the general documentation for KnowledgeFinder II. Here you can
+find the general information. Further details can be found in the
+subprojects:
+
+* link:KnowledgeFinder-II---Liferay+Webservice[KnowledgeFinderII - Liferay Webservice]
+* link:KnowledgeFinder-II---Frontend[KnowledgeFinderII - Frontend]
+* link:KnowledgeFinder-II-Dataimport[KnowledgeFinderII - Dataimport]
+
+[[KnowledgeFinderII-Documentation-Documentation]]
+Documentation
+~~~~~~~~~~~~~
+
+* link:KnowledgeFinder-II---Architectural-Overview[KnowledgeFinder
+II - Architectural Overview]
+** link:Architecture-Constraints[Architecture Constraints]
+** link:Building-Block-View[Building Block View]
+** link:Deployment-View[Deployment View]
+** link:Runtime-View[Runtime View]
+** link:System-Scope-and-Context[System Scope and Context]
+* link:KnowledgeFinder-II---Administration-Documentation[KnowledgeFinder
+II - Administration Documentation]
+* link:KnowledgeFinder-II---Developer-Documentation[KnowledgeFinder
+II - Developer Documentation]
+** link:KnowledgeFinder-II---Prerequisites[KnowledgeFinder
+II - Prerequisites]
+** link:KnowledgeFinder-II---Release-management[KnowledgeFinder
+II - Release management]
+* link:KnowledgeFinder-II---User-Documentation[KnowledgeFinder
+II - User Documentation]
+* link:KnowledgeFinder-II---Glossary[KnowledgeFinder II -
+Glossary]
+* link:KnowledgeFinder-II---Licenses[KnowledgeFinder II -
+Licenses]
+
+
+

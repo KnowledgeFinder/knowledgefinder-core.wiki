@@ -1,0 +1,70 @@
+This is the general getting started section of the developer
+documentation for KnowledgeFinderII. First follow these steps, then
+proceed to the following guides:
+
+* link:Liferay-Webservice---Get-Started[Liferay Webservice - Get Started]
+* link:Frontend---Get-started[Frontend - Get started]
+* link:Dataimport---Get-started[Dataimport - Get started]
+
+* link:#KnowledgeFinderII-Prerequisites-Installtheprerequisites[Install
+the prerequisites ]
+** link:#KnowledgeFinderII-Prerequisites-Java[Java]
+** link:#KnowledgeFinderII-Prerequisites-Maven(Buildtoolforproject)[Maven
+(Build tool for project)]
+** link:#KnowledgeFinderII-Prerequisites-Git(VersionControllSystem)[Git
+(VersionControllSystem)]
+
+[[KnowledgeFinderII-Prerequisites-Installtheprerequisites]]
+Install the prerequisites 
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+[[KnowledgeFinderII-Prerequisites-Java]]
+Java
+^^^^
+
+Icon
+
+From http://lucene.apache.org/solr/4_8_1/SYSTEM_REQUIREMENTS.html:
+"__Apache Solr runs of Java 7 or greater, Java 8 is verified to be
+compatible and may bring some performance improvements. When using
+Oracle Java 7 or OpenJDK 7, be sure to not use the GA build 147 or
+update versions u40, u45 and u51! We recommend using u55 or later__."
+
+Icon
+
+Please Note: For JDK 1.7.0 u55, u65 and u67, as well as JDK 1.8.0 u11
+and u20 the tests in dataimport throws the Error
+https://jira.codehaus.org/browse/GROOVY-6951[java.lang.VerifyError: Bad
+<init> method call from inside of a branch]. Use 1.7.0 u60 or 1.7.0 u72
+and greater or 1.8.0 u25 and greater. Another option to go around this
+is to use the VM argument "-noverify".
+
+* Download and install the JDK 7
+(http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
+
+
+
+
+
+http://maven.apache.org/download.html[Maven] (Build tool for project)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+* Maven is used to build the project and get its dependencies.
+* Any maven implementation is suitable. There is on included in the
+current Eclipse release(Neon). +
+
+
+
+
+Git (VersionControllSystem) +
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+* Any tool to clone git projects (one is included in current release of
+eclipse(Neon))
+* clone the repository from our gitlab at
+https://github.com/KnowledgeFinder/KnowledgeFinderCore
+* you can import the projects in eclipse via the "Existing Maven
+project" wizard. Chose under Advanced the name pattern with
+<names>
+
+

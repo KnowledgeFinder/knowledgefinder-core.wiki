@@ -1,0 +1,120 @@
+
+The Knowledge Finder allows the classification and indexing of any
+documents as well as web-based searching for information. Not only full
+texts are processed but also metadata. These are extracted from the data
+connections. Possible connections are: SVN, WebDAV, XML, databases, flat
+files.
+
+So called crawlers are used to extract the metadata from a data source.
+The crawler uses the interfaces of the corresponding technology of the
+data source of which the metadata is to be extracted. Has a set of
+metadata in addition to the metadata attributes a reference to the full
+text document, the crawler evaluates this reference and importes the
+related documents. A metadata record is retrieved by the crawler, stored
+in the Knowledge Finder and prepared for indexing per data entry. The
+crawling is an offline activity, which is typically ran once a day due
+to the enormous amount of data in many projects. Then the data can be
+indexed.
+
+The indexer now processes the metadata and full texts from the
+respective data sources and writes them into an inverted index. As part
+of the metadata indexing a metadata model is used. This flexible model
+represents the structure of the metadata and is used to process the
+metadata during the indexing and the search process. Each metadata
+attribute is treated individually in the indexing phase and stored as a
+separate value in the index. This allows quick filtering of records by
+metadata attributes. This procedure enables the user interface the
+display of facets filter based on the metadata attributes. The indexer
+does its work as well as an offline activity.
+
+After indexing, the search engine can access the index and search the
+respective databases. For this purpose, this component runs alongside
+the actual search through the interaction with the user. Here, the
+processing of the query, the relevance determination, and presentation
+of results will take place. To perform the search, this component first
+transformes the information needs of the user in an appropriate form of
+representation. Subsequently, a search and the subsequent ranking is
+performed. Recently the search engine presents the result set within the
+user interface. To generate the facets, the search engine also uses the
+metadata model .
+
+
+
+Unlike
+https://wiki.dlr.de/confluence/display/KnowledgeFinder/KnowledgeFinder+I[KnowledgeFinder
+I], this project adds a visualization of the meta data and provides an
+interactive user interface for navigating through the knowledge. +
+
+[[KnowledgeFinderII-MainEnd-UserFeatures]]
+Main End-User Features
+~~~~~~~~~~~~~~~~~~~~~~
+
+The KnowledgeFinder II project provides a base software which is
+adaptable to different use cases. It provides a list of features which
+can be easily modified to fit the current need:
+
+* Full-text search
+(link:Frontend---User-Documentation#Frontend-UserDocumentation-Full-Textsearch[User
+documentation])
+* Visual Data Exploration
+(link:Frontend---User-Documentation#Frontend-UserDocumentation-DataExploration[User
+documentation])
+* Menu navigation
+(link:Frontend---User-Documentation#Frontend-UserDocumentation-Navigation[User
+documentation]) +
+ +
+
+For more information see the
+link:KnowledgeFinder-II---Documentation[KnowledgeFinder II
+- Documentation].
+
+[[KnowledgeFinderII-Subsystems]]
+Subsystems
+~~~~~~~~~~
+
+This proyect is divided in three modules to facilitate the adaptiation
+and configuration for the differents instances and new requirements.
+
+Error rendering macro 'detailssummary' : In template
+Confluence.Templates.Macro.MasterDetail.contentLink2: When evaluating
+"contextPath()": Error while computing function "contextPath()": null
+
+[[KnowledgeFinderII-Publications]]
+Publications
+~~~~~~~~~~~~
+
+* http://elib.dlr.de/82504/[Schäfer, Thorsten: "Semantische Suche in
+Wissensportalen", 2013]
+
+image:attachments/37498750/56263612.png[image,width=500]
+
+[[available-pages]]
+Available Pages:
+~~~~~~~~~~~~~~~~
+
+** KnowledgeFinder II
+*** link:KnowledgeFinder-II---Documentation[KnowledgeFinderII - Documentation]
+**** link:KnowledgeFinder-II---Architectural-Overview[KnowledgeFinderII - Architectural Overview]
+***** link:Architecture-Constraints[ArchitectureConstraints]
+***** link:Building-Block-View[Building Block View]
+***** link:Deployment-View[Deployment View]
+***** link:Runtime-View[Runtime View]
+***** link:System-Scope-and-Context[System Scope andContext]
+**** link:KnowledgeFinder-II---Administration-Documentation[KnowledgeFinderII - Administration Documentation]
+**** link:KnowledgeFinder-II---Developer-Documentation[KnowledgeFinderII - Developer Documentation]
+***** link:KnowledgeFinder-II---Prerequisites[KnowledgeFinderII - Prerequisites]
+***** link:KnowledgeFinder-II---Release-management[KnowledgeFinderII - Release management]
+**** link:KnowledgeFinder-II---User-Documentation[KnowledgeFinderII - User Documentation]
+**** link:KnowledgeFinder-II---Glossary[KnowledgeFinder II- Glossary]
+**** link:KnowledgeFinder-II---Licenses[KnowledgeFinder II- Licenses]
+*** link:KnowledgeFinder-II---Dataimport[KnowledgeFinderII - Dataimport]
+*** link:KnowledgeFinder-II---Liferay-Webservice[KnowledgeFinderII - Liferay Webservice]
+*** link:KnowledgeFinder-II---Frontend[KnowledgeFinder II- Frontend]
+*** link:KnowledgeFinder-II---Instances[KnowledgeFinder II- Instances]
+**** link:Example-configuration[Example configuration]
+**** link:STRADA[STRADA]
+*** link:Contribution[Contribution]
+**** link:Code-Guidelines[Code Guidelines]
+
+
+

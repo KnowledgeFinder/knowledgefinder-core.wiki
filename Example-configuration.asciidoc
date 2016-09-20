@@ -1,0 +1,138 @@
+
+
+
+This project should give a general overview how to configure the
+dataimport for KnowledgeFinderII.
+
+In the first section is described how to configure it on your system.
+The other parts should give you a deeper understanding of how this
+configuration works.
+
+Currently all configurations of this project are embedded in the main
+project at
+https://gitlab-ee.sc.dlr.de/KnowledgeFinder/KnowledgeFinder.git
+
+[[Exampleconfiguration-Usethisproject]]
+Use this project
+----------------
+
+For the dataimport you have to replace some values in the
+`data-conf.xml` file of the dataimport configuration.``Replace the
+`baseDir="/path/to/xml/files"` with your correct path of the metadata
+files of the example data and
+`relatedFileUrlPrefix="/path/to/pdf/files"` to the path of the example
+documents.
+
+*data-conf.xml*
+
+[source,theme:,Default;,brush:,xml;,gutter:,false]
+----
+<dataSource type="FileDataSource" />
+    <document>
+        <!-- the same transformers need to be defined for all entities -->
+        <!-- the order of the transformer is the order in which they are executed. 
+            The order of the fields are not important -->
+        <entity name="file" processor="FileListEntityProcessor"
+            baseDir="/path/to/xml/files"
+            fileName=".*xml" rootEntity="false" datasource="null"
+            transformer="de.dlr.knowledgefinderII.dataimport.utils.transformer.FilePathRelatedFileTransformer,
+                        de.dlr.knowledgefinderII.dataimport.utils.transformer.GenerateIdTransformer">
+            <field column="filePath"
+                relatedFileUrlPrefix="/path/to/pdf/files"
+                fileSuffix=".pdf" oldFileSuffix=".xml" />
+            <!-- GenerateIdTransformer -->
+            <field column="id" sourceColName="filePath" generateId="true" />
+            <!-- import file content -->
+            <entity name="metadataImport" processor="XPathEntityProcessor"
+                forEach="/documents/document" url="${file.fileAbsolutePath}"
+                transformer="TemplateTransformer,
+                        script:split,
+                        DateFormatTransformer">
+----
+
+
+
+When using the webservice you have to tell the webservice where to find
+solr, edit the file `webservice.properties` and set the correct values
+
+If you have an own Frontend theme you can use the css classed by setting
+the css classes in the file `facetFilterConfig.json` of the frontend
+configuration.
+
+
+
+[[Exampleconfiguration-ExampleData]]
+Example Data
+------------
+
+This part supplies 5 papers and there corresponding metadata in xml
+format.
+
+
+
+[[Exampleconfiguration-Dataimportconfiguration]]
+Dataimport configuration
+------------------------
+
+This part of the project provides the configuration needed to index the
+example data.
+
+Important for the dataimport are the files `data-conf.xml` and
+`schema.xml`.
+
+The `schema.xml` file describe how solr should store the
+data(see: http://wiki.apache.org/solr/SchemaXml).
+
+In the `data-conf.xml` is described how data should import in the
+schema(see:
+http://wiki.apache.org/solr/DataImportHandler[wiki.apache.org/solr/DataImportHandler]). 
+The example configuration use a __FileDataSource__. The used
+_EntityProcessors_ are __FileListEntityProcesor__,
+_XPathEntityProcessor_ and __CustomeTikaEntityProcessor__.
+
+The _FileListEntityProcessor_ find all xml files in the given directory
+to give the information where to find the files to the other processors.
+Furthermore he invokes some transformes to compute the ID of the entry
+and the path to the related pdf document.
+
+The _XPathEntityProcessor_ gets the metadata from the xml file and match
+them to the schema. It invokes transformers to get a proper java date
+object and split some comma separated strings to a list.
+
+In the end the _CustomTikaEtityProcessor_ gives solr the content of the
+pdf to parse this for a full text search.
+
+
+
+[[Exampleconfiguration-Webserviceconfiguration]]
+Webservice configuration
+------------------------
+
+This project holds the information were the solr server is expected and
+some access control files.
+
+In the file `webservice.proporties` is where the webservice expects solr
+and may username and password for solr. The other files give
+restrictions and default values for solr queries. For more information
+see
+link:Liferay-Webservice---Administration-Documentation#LiferayWebservice-AdministrationDocumentation-xmlroles[Liferay
+Webservice - Administration Documentation#xmlroles]
+
+
+
+[[Exampleconfiguration-Frontendconfiguration]]
+Frontend configuration
+----------------------
+
+Here you can find the required files for the frontend configuration.
+Normaly you should not have to change something.
+
+In the file `server.properties` is where liferay expects the webservice
+and which urls should be called to access it. The file
+`resultListConfig.json` contains information which attributes should be
+displayed in the result set, how many results should displayed per site
+and which sorts are available. The file `detailedViewConfig.json`
+contains which attributes should be displayed when clicking on "more
+information". The file `facetFilterConfig.json` describes the possible
+solr facets, just extended facets will be displayed.
+

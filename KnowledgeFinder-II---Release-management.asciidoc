@@ -1,0 +1,72 @@
+
+`<MajorKnowledgeFinderVersion>.<MinorKnowledgeFinderVersion>.<ProjectVersion> <ProjectName>`
+
+Project = i.e. EXAMPLE
+
+[[KnowledgeFinderII-Releasemanagement-Howtoincrementthereleasenumber]]
+How to increment the release number
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+[[KnowledgeFinderII-Releasemanagement-Projectchange]]
+Project change
+^^^^^^^^^^^^^^
+
+Change in project, which does not require a change in KnowledgeFinderII
+itself: Increase `<ProjectVersion>`
+
+_Example: Changing the configuration of a filter. _This would result in
+a switch from 1.1.4 X to_ 1.1.5 X for project X. Other projects won't be
+influenced. +
+_
+
+[[KnowledgeFinderII-Releasemanagement-MinorKnowledgeFinderupdate]]
+Minor KnowledgeFinder update
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Change in KnowledgeFinderII: Increase `<MinorKnowledgeFinderVersion>`,
+reset `<ProjectVersion>` to 0
+
+_Example: Added new filter type. _This would result in a switch from
+1.1.4 X to_ 1.2.0 X. This would happen for all projects. +
+_
+
+[[KnowledgeFinderII-Releasemanagement-MajorKnowledgeFinderupdate]]
+Major KnowledgeFinder update
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Major change in KnowledgeFinder: Increase
+`<MajorKnowledgeFinderVersion>`, reset `<MinorKnowledgeFinderVersion>`
+to 0, reset `<ProjectVersion>` to 0
+
+_Example: Swtiched to another visualisation framework. __This would
+result in a switch from 1.1.4 X to_ 2.0.0 X. This would happen for all
+projects._ +
+_
+
+[[KnowledgeFinderII-Releasemanagement-Specialcases]]
+Special cases
+^^^^^^^^^^^^^
+
+Here are some special examples which shall explain how this works in
+more complicated szenarios:
+
+Change in KnowledgeFinderII and in project: Increase
+`<MinorKnowledgeFinderVersion>`, reset `<ProjectVersion>` to 0, increase
+`<ProjectVersion>` only for changed project.
+
+_Example: Added new filter type and use it in project X, but not in
+project Y. This would result in a switch from 1.1.4 X to 1.2.1 X for
+project X, and from 1.1.4 Y to 1.2.0 Y for project Y._
+
+Major change in KnowledgeFinderII and in project: Increase
+`<MajorKnowledgeFinderVersion>`, reset `<MinorKnowledgeFinderVersion>`
+to 0, reset `<ProjectVersion>` to 0, increase `<ProjectVersion>` only
+for changed project.
+
+_Example: Updated SolR version, which results not in code changes, but
+all configurations would have to be updated. This would result in a
+switch from 1.1.4 X to 2.0.1 X. __This would happen for all projects.___
+
+_ +
+_
+
