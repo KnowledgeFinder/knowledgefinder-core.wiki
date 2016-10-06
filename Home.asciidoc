@@ -64,7 +64,7 @@ For more information see <<KnowledgeFinderII-documentation, KnowledgeFinder II -
 Subsystems
 ~~~~~~~~~~
 
-This project is divided in three modules to facilitate the adaptiation
+This project is divided in three modules to facilitate the adaptation
 and configuration for the differents instances and new requirements.
 
 * <<KnowledgeFinderII-data-import, KnowledgeFinder II - Data import>>
