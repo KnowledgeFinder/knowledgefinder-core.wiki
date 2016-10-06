@@ -90,8 +90,10 @@ Available Pages:
 
 [[KnowledgeFinderII-data-import]]
 * https://github.com/DLR-SC/KnowledgeFinderDataimport/wiki[KnowledgeFinderII - Dataimport]
+
 [[KnowledgeFinderII-liferay-webservice]]
 * https://github.com/DLR-SC/KnowledgeFinderWebservice/wiki[KnowledgeFinderII - Liferay Webservice]
+
 [[KnowledgeFinderII-frontend]]
 * https://github.com/DLR-SC/KnowledgeFinderWebservice/wiki[KnowledgeFinder II- Frontend]
 * link:KnowledgeFinder-II---Instances[KnowledgeFinder II- Instances]
