@@ -77,8 +77,6 @@ Publications
 * http://elib.dlr.de/82504/[Schäfer, Thorsten: "Semantische Suche in
 Wissensportalen", 2013]
 
-image:attachments/37498750/56263612.png[image,width=500]
-
 [[available-pages]]
 Available Pages:
 ~~~~~~~~~~~~~~~~
