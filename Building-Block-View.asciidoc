@@ -1,3 +1,7 @@
+ifdef::env-github[]
+:note-caption: :information_source:
+endif::[]
+
 :imagesdir: https://github.com/DLR-SC/wiki-attachments/blob/master/KnowledgeFinder
 
 :toc:
@@ -13,15 +17,17 @@ image:Level1.png[]
 == Solr Index
 This subsystem is responsible for importing the information from the SVN repositories in a SolrIndex and supling it using an API.
 
-:exclamation: More information: [KnowledgeFinder II - Solr Index]
+NOTE: More information link:[KnowledgeFinder II - Solr Index]
 
 == Webservice
 This subsystem provides a webservice to read the data from a SolrIndex.
->More information: [KnowledgeFinder II - Liferay Webservice]()
+
+NOTE: More information link:[KnowledgeFinder II - Liferay Webservice]
 
 == Visualization
 This subsystem provides a porlet to show (with graphic elements) the information obteined from the webservice.
->More information: [KnowledgeFinder II - Visualization]()
+
+NOTE: More information link:[KnowledgeFinder II - Visualization]
 
 = Level 2
 == Building Block - Solr Index
