@@ -39,7 +39,6 @@ user interface. To generate the facets, the search engine also uses the
 metadata model .
 
 
-
 Unlike
 https://wiki.dlr.de/confluence/display/KnowledgeFinder/KnowledgeFinder+I[KnowledgeFinder
 I], this project adds a visualization of the meta data and provides an
@@ -59,16 +58,18 @@ can be easily modified to fit the current need. The link:Frontend-User-Documenta
 
 * Menu navigation 
 
-For more information see the
-link:KnowledgeFinder-II---Documentation[KnowledgeFinder II
-- Documentation].
+For more information see <<KnowledgeFinderII-documentation, KnowledgeFinder II - Documentation>>
 
 [[KnowledgeFinderII-Subsystems]]
 Subsystems
 ~~~~~~~~~~
 
-This proyect is divided in three modules to facilitate the adaptiation
+This project is divided in three modules to facilitate the adaptiation
 and configuration for the differents instances and new requirements.
+
+* <<KnowledgeFinderII-data-import, KnowledgeFinder II - Data import>>
+* <<KnowledgeFinderII-frontend, KnowledgeFinder II - Frontend>>
+* <<KnowledgeFinderII-liferay-webservice, KnowledgeFinder II - Liferay Webservice>>
 
 [[KnowledgeFinderII-Publications]]
 Publications
@@ -80,7 +81,28 @@ Wissensportalen", 2013]
 [[available-pages]]
 Available Pages:
 ~~~~~~~~~~~~~~~~
+[[KnowledgeFinderII-documentation]]
+* link:KnowledgeFinder-II---Documentation[KnowledgeFinder II - Documentation].
+** link:KnowledgeFinder-II---Architectural-Overview[KnowledgeFinderII - Architectural Overview]
+** link:KnowledgeFinder-II---Developer-Documentation[KnowledgeFinderII - Developer prerequisites and release management]
+** link:KnowledgeFinder-II---Glossary[KnowledgeFinder II- Glossary]
+** link:KnowledgeFinder-II---Licenses[KnowledgeFinder II- Licenses]
 
+[[KnowledgeFinderII-data-import]]
+* https://github.com/DLR-SC/KnowledgeFinderDataimport/wiki[KnowledgeFinderII - Dataimport]
+[[KnowledgeFinderII-liferay-webservice]]
+* https://github.com/DLR-SC/KnowledgeFinderWebservice/wiki[KnowledgeFinderII - Liferay Webservice]
+[[KnowledgeFinderII-frontend]]
+* https://github.com/DLR-SC/KnowledgeFinderWebservice/wiki[KnowledgeFinder II- Frontend]
+* link:KnowledgeFinder-II---Instances[KnowledgeFinder II- Instances]
+** link:Example-configuration[Example configuration]
+** link:STRADA[STRADA - DLR internal]
+* link:Contribution[Contribution]
+** link:Code-Guidelines[Code Guidelines]
+
+
+
+////
 ** KnowledgeFinder II
 *** link:KnowledgeFinder-II---Documentation[KnowledgeFinderII - Documentation]
 **** link:KnowledgeFinder-II---Architectural-Overview[KnowledgeFinderII - Architectural Overview]
@@ -104,3 +126,4 @@ Available Pages:
 **** link:STRADA[STRADA]
 *** link:Contribution[Contribution]
 **** link:Code-Guidelines[Code Guidelines]
+////
