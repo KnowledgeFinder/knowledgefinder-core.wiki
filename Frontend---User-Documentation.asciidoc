@@ -1,7 +1,7 @@
-[[full_text_search]]
+[[full-text-search]]
 == Full text search
-[<<simple_search, Simple search>>] [<<matched_phrase_search, Matched phrase search>>]
-[<<disjunctive_search, Disjunctive search>>] [<<conjunctive_search, Conjunctive search>>] [<<exclusive_search, Exclusive search>>] [<<wildcard_searches, Wildcard searches>>] [<<fuzzy_search, Fuzzy search>>]
+[<<simple-search, Simple search>>] [<<matched-phrase-search, Matched phrase search>>]
+[<<disjunctive-search, Disjunctive search>>] [<<conjunctive-search, Conjunctive search>>] [<<exclusive-search, Exclusive search>>] [<<wildcard-searches, Wildcard searches>>] [<<fuzzy-search, Fuzzy search>>]
 
 :imagesdir: https://github.com/DLR-SC/wiki-attachments/blob/master/KnowledgeFinder
 
@@ -10,7 +10,7 @@ image:search.png[search bar]
 The full-text field searchs the given value in title, description, authors and keywords of the documents.
 
 === Simple search
-[[simple_search]]
+[[simple-search]]
 By default it search for content that contains any of the given values.
 
 *Example*
@@ -20,7 +20,7 @@ This search look for documents with 'germany' or  '2002'
 germany 2002
 ----
 
-[[matched_phrase_search]]
+[[matched-phrase-search]]
 === Matched phrase search
 Use double quotes to search for content that contains exactly a phrase.
 
@@ -31,7 +31,7 @@ This search look for documents that contain exactly 'germany 2002'
 "germany 2002"
 ----
 
-[[disjunctive_search]]
+[[disjunctive-search]]
 === Disjunctive search
 Use OR operador to search for content that contains one of the given terms.
 
@@ -43,7 +43,7 @@ germany OR 2002
 germany OR 2002
 ----
 
-[[conjunctive_search]]
+[[conjunctive-search]]
 === Conjunctive search
 Use AND operador to search for content that contains all given  terms.
 
@@ -54,7 +54,7 @@ To search for content that contains 'germany' and '2002', use the operator AND i
 germany AND 2002
 ----
 
-[[exclusive_search]]
+[[exclusive-search]]
 === Exclusive search
 Use - or NOT to exclude documents that contains a value.
 
@@ -66,7 +66,7 @@ germany NOT 2002
 germany -2002
 ----
 
-[[wildcard_searches]]
+[[wildcard-searches]]
 === Wildcard searches
 
 Use wirdcards ? (one character) and  *(multiple characters) to substitute a character as a stand in for any word or letter in a search phrase.
@@ -93,7 +93,7 @@ ge*man?
 ----
 
 === Fuzzy search
-[[fuzzy_search]]
+[[fuzzy-search]]
 Use a tilde character to find words spelled similarly.
 
 To search for traffic, if unsure about spelling:
@@ -170,7 +170,7 @@ An Information message is shown with the properties of this edge.
 
 [[results]]
 == Results
-[<<sorting, Sorting>>] [<<results_counter, Results counter>>] [<<more_information, More information>>] [<<text_highlighting, Text highlighting>>] [<<interactions, Interactions>>]
+[<<sorting, Sorting>>] [<<results-counter, Results counter>>] [<<more-information, More information>>] [<<text-highlighting, Text highlighting>>] [<<interactions, Interactions>>]
 
 image::results.png[]
 
@@ -183,17 +183,17 @@ By selecting one of the options of the field "Sort by" you can select how to sor
 - Relevante: from highest score to lowest score
 - Actuality: Modified Date Newest to Oldest
 
-[[results_counter]]
+[[results-counter]]
 === Results counter
 When the list of documents changes, the counter is updated.
 
-[[more_information]]
+[[more-information]]
 === More information
 For each document there is a link "More information" to open a popup window with all its available information.
 
-[[text_highlighting]]
+[[text-highlighting]]
 === Text highlighting
-If a <<full_text_search, Full-Text search>> is activated, these strings in all the titles and descriptions are highlighted.
+If a <<full-text-search, Full-Text search>> is activated, these strings in all the titles and descriptions are highlighted.
 
 image::popup.png[]
 image::highresult.png[]
@@ -202,9 +202,9 @@ image::highresult.png[]
 === Interactions
 *Mouse over*
 
-When the mouse moves over a document, all the nodes without a directly relation with document will be lowlighted .In the <<navigation, Navigation>>, all its attributes are also highlighted.
+When the mouse moves over a document, all the nodes without a directly relation with document will be lowlighted. In the <<navigation, Navigation>>, all its attributes are also highlighted.
 
-[[current_selection]]
+[[current-selection]]
 == Current selection
 
 image::current.png[]
