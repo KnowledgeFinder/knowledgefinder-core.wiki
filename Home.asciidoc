@@ -70,10 +70,6 @@ Subsystems
 This proyect is divided in three modules to facilitate the adaptiation
 and configuration for the differents instances and new requirements.
 
-Error rendering macro 'detailssummary' : In template
-Confluence.Templates.Macro.MasterDetail.contentLink2: When evaluating
-"contextPath()": Error while computing function "contextPath()": null
-
 [[KnowledgeFinderII-Publications]]
 Publications
 ~~~~~~~~~~~~
@@ -110,6 +106,3 @@ Available Pages:
 **** link:STRADA[STRADA]
 *** link:Contribution[Contribution]
 **** link:Code-Guidelines[Code Guidelines]
-
-
-
