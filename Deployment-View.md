@@ -1,1 +1,0 @@
-![](https://github.com/DLR-SC/wiki-attachments/blob/master/KnowledgeFinder/DeploymentView.png)
