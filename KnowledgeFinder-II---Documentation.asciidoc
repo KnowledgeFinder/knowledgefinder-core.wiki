@@ -10,13 +10,7 @@ subprojects:
 Documentation
 ~~~~~~~~~~~~~
 
-* link:KnowledgeFinder-II---Architectural-Overview[KnowledgeFinder
-II - Architectural Overview]
-** link:Architecture-Constraints[Architecture Constraints]
-** link:Building-Block-View[Building Block View]
-** link:Deployment-View[Deployment View]
-** link:Runtime-View[Runtime View]
-** link:System-Scope-and-Context[System Scope and Context]
+* link:KnowledgeFinder-II---Architectural-Overview[KnowledgeFinder II - Architectural Overview]
 * link:KnowledgeFinder-II---Administration-Documentation[KnowledgeFinder
 II - Administration Documentation]
 * link:KnowledgeFinder-II---Developer-Documentation[KnowledgeFinder
