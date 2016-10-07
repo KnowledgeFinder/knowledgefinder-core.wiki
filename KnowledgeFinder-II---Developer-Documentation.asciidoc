@@ -2,14 +2,3 @@
 II - Prerequisites]
 * link:KnowledgeFinder-II---Release-management[KnowledgeFinder
 II - Release management]
-
-
-
-Icon
-
- Further details can be found here:
-
-* link:Liferay-Webservice---Developer-documentation[Liferay Webservice - Developer documentation]
-* link:Frontend---Developer-Documentation[Frontend - Developer Documentation]
-* link:Dataimport---Developer-Documentation[Dataimport - Developer Documentation]
-
