@@ -67,9 +67,9 @@ Subsystems
 This project is divided in three modules to facilitate the adaptation
 and configuration for the differents instances and new requirements.
 
-* <<KnowledgeFinderII-data-import, KnowledgeFinder II - Data import>>
-* <<KnowledgeFinderII-frontend, KnowledgeFinder II - Frontend>>
-* <<KnowledgeFinderII-liferay-webservice, KnowledgeFinder II - Liferay Webservice>>
+* <<available-pages, KnowledgeFinder II - Data import>>
+* <<available-pages, KnowledgeFinder II - Frontend>>
+* <<available-pages, KnowledgeFinder II - Liferay Webservice>>
 
 [[KnowledgeFinderII-Publications]]
 Publications
