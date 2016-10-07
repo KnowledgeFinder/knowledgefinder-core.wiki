@@ -67,9 +67,9 @@ Subsystems
 This project is divided in three modules to facilitate the adaptation
 and configuration for the differents instances and new requirements.
 
-* <<available-pages, KnowledgeFinder II - Data import>>
-* <<available-pages, KnowledgeFinder II - Frontend>>
-* <<available-pages, KnowledgeFinder II - Liferay Webservice>>
+* <<KnowledgeFinderII-data-import, KnowledgeFinder II - Data import>>
+* <<KnowledgeFinderII-liferay-webservice, KnowledgeFinder II - Frontend>>
+* <<KnowledgeFinderII-frontend, KnowledgeFinder II - Liferay Webservice>>
 
 [[KnowledgeFinderII-Publications]]
 Publications
@@ -95,7 +95,7 @@ Available Pages:
 * https://github.com/DLR-SC/KnowledgeFinderWebservice/wiki[KnowledgeFinderII - Liferay Webservice]
 
 [[KnowledgeFinderII-frontend]]
-* https://github.com/DLR-SC/KnowledgeFinderWebservice/wiki[KnowledgeFinder II- Frontend]
+* link:KnowledgeFinder-II---Frontend[KnowledgeFinder II- Frontend]
 * link:KnowledgeFinder-II---Instances[KnowledgeFinder II- Instances]
 ** link:Example-configuration[Example configuration]
 ** link:STRADA[STRADA - DLR internal]
