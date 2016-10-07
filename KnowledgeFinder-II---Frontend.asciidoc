@@ -16,10 +16,6 @@ Features
 * Details pop-up
 ** Text highlighting
 
-The visualisation are available for the following instances:
-
-* link:KnowledgeFinder-II-Frontend-STRADA[STRADA II]
-
 Documentation
 ~~~~~~~~~~~~~
 
