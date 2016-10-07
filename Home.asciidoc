@@ -82,7 +82,7 @@ Wissensportalen", 2013]
 Available Pages:
 ~~~~~~~~~~~~~~~~
 [[KnowledgeFinderII-documentation]]
-* link:KnowledgeFinder-II---Documentation[KnowledgeFinder II - Overview].
+* link:KnowledgeFinder-II---Documentation[KnowledgeFinder II - Overview]
 
 [[KnowledgeFinderII-data-import]]
 * https://github.com/DLR-SC/KnowledgeFinderDataimport/wiki[KnowledgeFinderII - Dataimport]
