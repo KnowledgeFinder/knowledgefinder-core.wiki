@@ -22,3 +22,4 @@ Documentation
 * link:Frontend---User-Documentation[Frontend - User Documentation]
 * link:Frontend---Developer-documentation[Frontend - Developer documentation]
 * link:Frontend---Administration-Documentation[Frontend - Administration Documentation]
+* link:Frontend---Licenses[Frontend - Licenses]
