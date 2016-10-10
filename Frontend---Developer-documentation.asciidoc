@@ -12,9 +12,10 @@ https://github.com/KnowledgeFinder/KnowledgeFinderCore/wiki/KnowledgeFinder-II--
 Also this portlet requires a instance of
 link:https://github.com/DLR-SC/KnowledgeFinderWebservice/wiki[KnowledgeFinderII - Liferay Webservice] running on the same machine.
 
+
 toc::[]
 
-= Frontend - Get started
+= Get started
 
 == Install the prerequisites
 
@@ -150,7 +151,7 @@ webpage
 .. save the configuration
 
 
-= Frontend - Styling
+= Styling
 
 The styles are written in link:http://lesscss.org/[Less] and can be compiled with Node.js module Grunt
 
@@ -172,7 +173,7 @@ If no job name is provided, the default job is executed.
 |default |will compile the less files to minified CSS files
 |==========================================================
 
-= Frontend - Testing
+= Testing
 
 *Write Unit tests*
 
