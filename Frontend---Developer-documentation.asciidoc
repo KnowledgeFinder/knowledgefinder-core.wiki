@@ -1,0 +1,224 @@
+ifdef::env-github[]
+:note-caption: :information_source:
+:warning-caption: :warning: 
+endif::[]
+
+:toc:
+:toc-placement!:
+
+WARNING: Before starting, please make sure you already set up the general
+KnowledgeFinder requirements:
+https://github.com/KnowledgeFinder/KnowledgeFinderCore/wiki/KnowledgeFinder-II---Prerequisites[KnowledgeFinder II- Prerequisites].
+Also this portlet requires a instance of
+link:https://github.com/DLR-SC/KnowledgeFinderWebservice/wiki[KnowledgeFinderII - Liferay Webservice] running on the same machine.
+
+toc::[]
+
+= Frontend - Get started
+
+== Install the prerequisites
+
+You need to be able to install and run commands via node.js and npm.
+This can be done with:
+
+* Eclipse extension: +
+** Spring IDE from
+http://dist.springsource.com/release/TOOLS/update/e4.3/ (you only need
+to install the components containing the phrase "Spring IDE")
+* Standart node.js installation:
+** Download and Install Node.js (https://nodejs.org/en/) or via package
+manager
+
+*Install Node.js project dependencies:*
+
+Invoke the command `npm install` on the file `package.json`, located in _de.dlr.knowledgefinderII.webapp.frontend_
+
+package.json contains all necessary modules needed in this project and
+the above command will install all the listed modules.
+
+== Checkout, Build, and Deploy
+
+*Deploy project*
+
+
+*Checkout  parent project (if not already done)*
+
+If not already done clone the repository at
+https://github.com/KnowledgeFinder/KnowledgeFinderWebservice[https://github.com/KnowledgeFinder/KnowledgeFinderWebservice]
+
+NOTE: To build the project another settings configuration project is needed.
+For a list see link:KnowledgeFinder-II---Instances[KnowledgeFinder II - Instances]
+
+On this site the already included example configuration is used to describe the configuration
+
+There are several themes to choose from:
+
+* https://svn.sistec.dlr.de/svn/KnowledgeFinderII/Projects/STRADA/trunk/de.dlr.knowledgefinderII.webapp.theme.strada
+(https://svn-dmz.sistec.dlr.de/svn/KnowledgeFinderII/Projects/STRADA/trunk/de.dlr.knowledgefinderII.webapp.theme.strada[DMZ])
+* https://svn.sistec.dlr.de/svn/KnowledgeFinderII/Core/trunk/de.dlr.knowledgefinderII.webapp.theme.dlr
+(https://svn-dmz.sistec.dlr.de/svn/KnowledgeFinderII/Core/trunk/de.dlr.knowledgefinderII.webapp.theme.dlr[DMZ])
+
+*Build project*
+
+Make sure the the module _de.dlr.knowledgefinderII.webapp.frontend_ is used:
+
+*KnowledgeFinderWebservice/pom.xml*
+
+[source,theme, xml:,Default;,brush:,xml;,gutter:,false]
+----
+...
+<modules>
+    ...
+    <module>frontend</module>
+</modules>
+...
+----
+
+otherwise see link:Liferay-Webservice---Get-Started#LiferayWebservice-GetStarted-buildproject[Liferay
+Webservice - Get Started] to build frontend together with the webservice
+
+To build the theme: replace flavor with the name of the theme i.e. dlr
+
+* Command line:
++
+[source,theme, bash:,Default;,brush:,powershell;,gutter:,false]
+----
+cd ./de.dlr.knowledgefinderII.webapp.theme.<flavor>/
+mvn clean install
+----
++
+If Maven runs out of memory set the environment variable `MAVEN_OPTS` e.g. to `-Xmx512m`.
+* Eclipse: 
+** Add new Maven Run Configuration with base directory
+`${workspace_loc:/de.dlr.knowledgefinderII.webapp.theme.<flavor>}`, goal `clean install` to build the webservice project.
+
+*Add auto deploy*
+
+see link:Liferay-Webservice---Get-Started#LiferayWebservice-GetStarted-autodeploy[Liferay
+Webservice - Get Started] to build frontend portlet together with the
+webservice
+
+To build theme, replace flavor with the name of the theme i.e. dlr
+
+* Command line:
++
+[source,theme, bash:,Default;,brush:,powershell;,gutter:,false]
+----
+cd ./de.dlr.knowledgefinderII.webapp.theme.<flavor>/
+mvn liferay:deploy
+----
++
+If Maven runs out of memory set the environment variable `MAVEN_OPTS` e.g. to `-Xmx512m`.
+* Eclipse: 
+** Add new Maven Run Configuration with base directory
+`${workspace_loc:/de.dlr.knowledgefinderII.webapp.theme.<flavor>}`, goal `clean install` to build the webservice project.
+
+== Configure Webservice
+
+This portlet requires an instance of
+link:KnowledgeFinder-II---Liferay-Webservice[KnowledgeFinder
+II - Liferay Webservice] running on the same machine or the server have
+to set headers needed for "Cross-origin resource sharing"
+
+NOTE: http://www.w3.org/TR/XMLHttpRequest/ https://www.w3.org/TR/cors/
+
+*de.dlr.knowledgefinderII.frontend.portal/src/main/resources/server.properties*
+
+[source,theme:,Default;,brush:,bash;,gutter:,false]
+----
+host=http://localhost:8080
+url=/api/jsonws/KnowledgeFinderWebservice.knowledgefinder/
+urlDocuments=get-documents/
+urlNodes=get-nodes/
+----
+
+== Install Portlets and Theme
+
+. start Liferay Server (see
+link:Liferay-Webservice---Get-Started#LiferayWebservice-GetStarted-startLiferayServer[Liferay
+Webservice - Get Started])
+. log into the portal
+. deploy werservice and frontend portlets, as well as the theme (see
+auto deploy)
+. add the application to the site. See
+http://www.liferaysavvy.com/2014/06/install-portlet-applications-in-liferay.html
+. click edit page button and in the top left hand section of the
+webpage
+.. select Look and Feel
+.. select Define a specific look and feel for this page.
+.. find and select your theme
+.. save the configuration
+
+
+= Frontend - Styling
+
+The styles are written in link:http://lesscss.org/[Less] and can be compiled with Node.js module Grunt
+
+*Compile Less*
+
+In a console, execute one of the grunt jobs with
+
+[source,theme:,Default;,brush:,bash;,gutter:,false]
+----
+grunt [job name]
+----
+
+If no job name is provided, the default job is executed.
+
+[cols=",",options="header",]
+|==========================================================
+|job name |description
+|styles |will compile the less to CSS files
+|default |will compile the less files to minified CSS files
+|==========================================================
+
+= Frontend - Testing
+
+*Write Unit tests*
+
+The unit test are located in `src/test/webapp/mocha`. See existing tests as example.
+
+*Execute Unittest*
+
+In a console, execute one of the grunt jobs with
+
+[source,theme:,Default;,brush:,bash;,gutter:,false]
+----
+grunt [job name]
+----
+
+If no job name is provided, the default job is executed.
+
+[width="100%",cols="50%,50%",options="header",]
+|=======================================================================
+|jop name |description
+|unitTest a|
+test source files with jshint
+
++ execute unit test in firefox and chrome
+
++ build test & coverage report
+
+Please Note: if a jshint is found the unit test are not executed
+
+|unitTestChrome a|
+test source files with jshint
+
++ execute unit test in chrome
+
++ build test & coverage report
+
+Please Note: if a jshint is found the unit test are not executed
+
+|unitTestFirefox a|
+test source files with jshint
+
++ execute unit test in firefox
+
++ build test & coverage report
+
+Please Note: if a jshint is found the unit test are not executed
+
+|default |like unitTest, but the unit test are executed even if a jshint
+is detected
+|=======================================================================
