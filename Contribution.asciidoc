@@ -7,12 +7,7 @@ points
 
 * https://wiki.dlr.de/confluence/display/~lamp_fl[Lamprecht, Florian]
 
-[[Contribution-Beinvolved]]
-Be involved
------------
-
-
-
+== Be involved
 * Join the KnowledgeFinder Mailing lists
 * Help with the documentation
 * promote KnowledgeFinder
@@ -20,11 +15,7 @@ Be involved
 * write bug reports
 * verify and update bug reports
 
-
-
-[[Contribution-ContributingCode]]
-Contributing Code
------------------
+== Contributing Code
 
 We are happy for every help we get. You can provide features, bugfixes,
 test, documentation or examples. It would be nice if you could provide
@@ -36,20 +27,12 @@ improve it. To cite "Yonik Seeley's (Solr committer) Law of Patches"
 "A half-baked patch […], with no documentation, no tests and no backwards compatibility is better than no patch at all."
 ----
 
-
-
-
-
-
-
 To set up your developing environment please see at the development
 documentation
 link:KnowledgeFinder-II---Developer-Documentation[KnowledgeFinder
 II - Developer Documentation]
 
-[[Contribution-Makingchanges]]
-Making changes
-~~~~~~~~~~~~~~
+== Making changes
 
 Before you start you might want to discuss your proposed changes on the
 dev mailing list or in the issue tracker. This will improve the chances
@@ -67,4 +50,3 @@ Guidelines]
 and features
 
 Finally create or update your pull request
-
