@@ -58,7 +58,7 @@ can be easily modified to fit the current need. The link:Frontend-User-Documenta
 
 * Menu navigation 
 
-For more information see <<KnowledgeFinderII-documentation, KnowledgeFinder II - Documentation>>
+For more information see <<complete-documentation, Complete documentation>>
 
 [[KnowledgeFinderII-Subsystems]]
 Subsystems
@@ -71,16 +71,10 @@ and configuration for the differents instances and new requirements.
 * Frontend
 * Liferay Webservice
 
-[[KnowledgeFinderII-Publications]]
-Publications
-~~~~~~~~~~~~
+[[complete-documentation]]
+Complete documentation:
+~~~~~~~~~~~~~~~~~~~~~~~
 
-* http://elib.dlr.de/82504/[Schäfer, Thorsten: "Semantische Suche in
-Wissensportalen", 2013]
-
-[[available-pages]]
-Available Pages:
-~~~~~~~~~~~~~~~~
 [[KnowledgeFinderII-documentation]]
 * link:KnowledgeFinder-II---Documentation[KnowledgeFinder II - Overview]
 
@@ -99,6 +93,12 @@ Available Pages:
 ** link:Code-Guidelines[Code Guidelines]
 
 
+[[KnowledgeFinderII-Publications]]
+Publications
+~~~~~~~~~~~~
+
+* http://elib.dlr.de/82504/[Schäfer, Thorsten: "Semantische Suche in
+Wissensportalen", 2013]
 
 ////
 ** KnowledgeFinder II
