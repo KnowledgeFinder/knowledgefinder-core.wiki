@@ -87,11 +87,8 @@ Complete documentation:
 [[KnowledgeFinderII-frontend]]
 * link:KnowledgeFinder-II---Frontend[KnowledgeFinder II- Frontend]
 * link:KnowledgeFinder-II---Instances[KnowledgeFinder II- Instances]
-** link:Example-configuration[Example configuration]
-** link:STRADA[STRADA - DLR internal]
+* link:Code-Guidelines[Code Guidelines]
 * link:Contribution[Contribution]
-** link:Code-Guidelines[Code Guidelines]
-
 
 [[KnowledgeFinderII-Publications]]
 Publications
