@@ -2,19 +2,9 @@
 * link:STRADA[STRADA II] (DLR intern)
 * link:Example-configuration[Example configuration]
 
+== Project requirements:
 
-
-Projects should contain:
-
-* For dataimport:
-** Configured Solr DIH (see:
-http://wiki.apache.org/solr/DataImportHandler#Configuration_in_data-config.xml)
-** Configured Solr Schema (see: http://wiki.apache.org/solr/SchemaXml)
-** The basic solr configuration (see:
-http://wiki.apache.org/solr/SolrConfigXml) is provided by
-de.dlr.knowledgefinderII.dataimport.config.
-
-
-
-
-
+* Configured Solr DIH (see: http://wiki.apache.org/solr/DataImportHandler#Configuration_in_data-config.xml[Data Import Handler])
+* Configured Solr Schema (see: http://wiki.apache.org/solr/SchemaXml[SchemaXml])
+* The basic solr configuration (see: http://wiki.apache.org/solr/SolrConfigXml[SolrConfigXml]) is provided by
+`de.dlr.knowledgefinderII.dataimport.config`
