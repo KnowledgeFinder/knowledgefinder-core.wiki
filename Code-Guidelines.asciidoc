@@ -1,48 +1,25 @@
 
-
-
-[[CodeGuidelines-Codehavetobereadable]]
-Code have to be readable
-------------------------
-
-
-
+== Readable code
 Like the caption says, the most important rule is to make the code
 readable!
 
-[[CodeGuidelines-Encoding]]
-Encoding
-^^^^^^^^
+== Encoding
 
 All java files should be encoded as UTF-8. Non-ASCII characters should
 be entered as "\uXXXX" with XXXX representing the codepoint.
 
-
-
-[[CodeGuidelines-Useonestatementperline.]]
-Use one statement per line.
-^^^^^^^^^^^^^^^^^^^^^^^^^^^
+== Use one statement per line
 
 This makes it easier to pick out the statements and improves readability
 a lot.
 
-
-
-
-
-[[CodeGuidelines-Lineandclasslength]]
-Line and class length
-^^^^^^^^^^^^^^^^^^^^^
+== Line and class length
 
 the readability of classes and lines goes down with increasing length.
 Try to keep classes shorter than 1000 lines and lines under 120
 characters
 
-
-
-[[CodeGuidelines-Braces]]
-Braces
-^^^^^^
+== Braces
 
 We do not say that braces have to be in a new line or after the
 declaration of the class or method.
@@ -50,13 +27,8 @@ declaration of the class or method.
 But we want that every if statement has braces. Our code does not match
 this expectation, but we will improve this while working on it.
 
-
-
-[[CodeGuidelines-Naming]]
-Naming
-~~~~~~
-
-*Basic Conventions:*
+== Naming convention
+=== Basic Conventions:
 
 * DO NOT use single character names! *Except:* Focused use in small
 loops.
@@ -65,84 +37,24 @@ loops.
 
 *Detailed Recommendations:*
 
-Type
+[cols=",,",options="header",]
+|=======================================================================
+|*Type* |*Examples*|*Remarks*
+|File| BasicCalculation| Camel case, first letter capitalized, nouns. +
+Named in accordance to the contained class/interface + .java suffix
+|Package | de.dlr.sc| Lower case, no dashes or underscores
+|Classes, Interfaces, Abstract Classes | BaseCalculation, HttpRequest, SerializableListImpl| Camel case, first letter capitalized, nouns
+|Exceptions | DivisionByZeroException, SAXException | Like classes, *suffix*: Exception
+|Test Methods| testCalculateAverage() |Like methods, *prefix*:test
+|Constants| ROOT_PATH; COUNT_OBJECTS| All upper case, words separated by underscore
+|Variables| count, firstName | Camel case, first letter lower case
+|Member variables| sampleVariable, width | Like variables
+|Method parameters| name, availableResources | Like variables
+|=======================================================================
 
-Examples
+== Comments
 
-Remarks
-
-File
-
-BasicCalculation
-
-Camel case, first letter capitalized, nouns
-
-Named in accordance to the contained class/interface + `.java` suffix.
-
-Package
-
-http://de.dlr.sc[de.dlr.sc]
-
-Lower case, no dashes or underscores
-
-Classes, Interfaces, +
-Abstract Classes
-
-BaseCalculation, HttpRequest, SerializableListImpl
-
-Camel case, first letter capitalized, nouns
-
-Exceptions
-
-DivisionByZeroException, SAXException
-
-Like classes, *suffix:* Exception
-
-Methods
-
-doSomething, calculateAverage
-
-Camel case, first letter lower case, verbs
-
-Test Methods
-
-testCalculateAverage()
-
-Like methods, *prefix:* test
-
-Constants
-
-ROOT_PATH, COUNT_OBJECTS
-
-All upper case, words separated by underscore
-
-Variables
-
-count, firstName
-
-Camel case, first letter lower case
-
-Member Variables
-
-sampleVariable, width
-
-Like variables
-
-Method Parameters
-
-name, availableResources
-
-Like variables
-
-
-
-[[CodeGuidelines-Comments]]
-Comments
-~~~~~~~~
-
-[[CodeGuidelines-Everymoduleclassshouldstartwithitsspecificheader.]]
-Every module class should start with its specific header.
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+=== Every module class should start with its specific header
 
 *Usage Guidelines:*
 
@@ -150,13 +62,11 @@ Every module class should start with its specific header.
 Normally, It should just refer to a “LICENSE” file which is part of your
 project. This practice helps to avoid unnecessary maintenance work and
 is often sufficient from the legal point of view.
-* The header should **N***OT* mention the authors.
+* The header should **NOT** mention the authors.
 
-[[CodeGuidelines-Commentthe“right”things.]]
-Comment the “right” things.
-^^^^^^^^^^^^^^^^^^^^^^^^^^^
+=== Comment the “right” things
 
-* Which things need to be documented?
+* What needs to be documented?
 ** Every public class needs a
 http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html[Javadoc
 comment].
@@ -176,6 +86,3 @@ http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html#ex
 syntax].
 * Find a good mixture of good class/variable/method names, Javadoc, and
 unit tests.
-
-
-
