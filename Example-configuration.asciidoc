@@ -10,7 +10,7 @@ The other parts should give you a deeper understanding of how this
 configuration works.
 
 Currently all configurations of this project are embedded in the main
-project at https://github.com/DLR-SC/KnowledgeFinderCore[KnowledgeFinderCore]
+project at https://github.com/DLR-SC/KnowledgeFinderCore/wiki[KnowledgeFinderCore]
 
 = Use this project
 
