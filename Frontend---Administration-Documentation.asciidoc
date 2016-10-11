@@ -12,7 +12,7 @@ several parts, each for one kind of a filter.
 
 *src/main/resources/filterConfig.json*
 
-[source,js,theme:,Default;,brush:;,gutter:,false]
+[source,java,theme:,Default;,brush:;,gutter:,false]
 ----
 {
     "facets": [...],
@@ -28,7 +28,7 @@ are used to filter the results.
 
 *src/main/resources/filterConfig.json*
 
-[source,js,theme:,Default;,brush:;,gutter:,false]
+[source,java,theme:,Default;,brush:;,gutter:,false]
 ----
 "facets": [
         {
@@ -77,7 +77,7 @@ other. A collapsed facet is not show in the graph.
 
 *src/main/resources/filterConfig.json*
 
-[source,js,theme:,Default;,brush:;,gutter:,false]
+[source,java,theme:,Default;,brush:;,gutter:,false]
 ----
 "graph": {
         "nodes" : {
@@ -105,7 +105,7 @@ example wher create between to dates.
 
 *src/main/resources/filterConfig.json*
 
-[source,js,theme:,Default;,brush:;,gutter:,false]
+[source,java,theme:,Default;,brush:;,gutter:,false]
 ----
 "dateRange": {
         "field": "string",
@@ -137,7 +137,7 @@ example wher create between to dates.
 
 *src/main/resources/resultListConfig.json*
 
-[source,js,theme:,Default;,brush:;,gutter:,false]
+[source,java,theme:,Default;,brush:;,gutter:,false]
 ----
 {
   "title": {
@@ -195,7 +195,7 @@ title in the dropdown.
 
 *src/main/resources/resultListConfig.json*  Expand source
 
-[source,js,theme:,Default;,brush:;,gutter:,false]
+[source,java,theme:,Default;,brush:;,gutter:,false]
 ----
 "sortOptions" : [
         {    
@@ -234,7 +234,7 @@ Detail Modal.
 
 *src/main/resources/detailViewConfig.json*
 
-[source,js,theme:,Default;,brush:;,gutter:,false]
+[source,java,theme:,Default;,brush:;,gutter:,false]
 ----
 {
   "title": {
@@ -304,7 +304,7 @@ possible to export Bibtex.
 
 *src/main/resources/exportConfig.json*
 
-[source,js,theme:,Default;,brush:;,gutter:,false]
+[source,java,theme:,Default;,brush:;,gutter:,false]
 ----
 { "BibTeX": {
     "fields": [ 
