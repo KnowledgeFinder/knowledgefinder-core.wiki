@@ -320,5 +320,5 @@ Frontend can build the export query correctly.
 
 = Liferay installation
 
-The instructions to install Liferay is provided in link:Liferay-Webservice---Administration-Documentation[Liferay
+The instructions to install Liferay is provided in https://github.com/DLR-SC/KnowledgeFinderWebservice/wiki/Liferay-Webservice---Administration-Documentation[Liferay
 Webservice - Administration Documentation]
