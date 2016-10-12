@@ -5,10 +5,8 @@ require code in any form of you.
 This site is under construction and need additional information for all
 points
 
-* https://wiki.dlr.de/confluence/display/~lamp_fl[Lamprecht, Florian]
-
 == Be involved
-* Join the KnowledgeFinder Mailing lists
+* Join the KnowledgeFinder Mailing lists: KnowledgeFinder@dlr.de
 * Help with the documentation
 * promote KnowledgeFinder
 * link to the project site
