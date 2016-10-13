@@ -7,6 +7,8 @@ points
 
 == Be involved
 * Join the KnowledgeFinder Mailing lists: KnowledgeFinder@dlr.de
+** You can just send a mail if you are on the list
+** Sign up via: http://listserv.dlr.de/cgi-bin/wa?SUBED1=KnowledgeFinder&A=1
 * Help with the documentation
 * promote KnowledgeFinder
 * link to the project site
