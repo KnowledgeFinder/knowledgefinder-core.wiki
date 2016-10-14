@@ -1,4 +1,0 @@
-* link:KnowledgeFinder-II---Prerequisites[KnowledgeFinder
-II - Prerequisites]
-* link:KnowledgeFinder-II---Release-management[KnowledgeFinder
-II - Release management]
