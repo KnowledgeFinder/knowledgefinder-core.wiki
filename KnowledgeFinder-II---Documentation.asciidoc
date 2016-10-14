@@ -6,7 +6,7 @@ Documentation
 ~~~~~~~~~~~~~
 
 * link:KnowledgeFinder-II---Architectural-Overview[KnowledgeFinderII - Architectural Overview]
-* link:KnowledgeFinder-II---Developer-Documentation[KnowledgeFinderII - Developer prerequisites and release management]
+* link:KnowledgeFinder-II---Developer-prerequisites-and-release-management[KnowledgeFinderII - Developer prerequisites and release management]
 * link:KnowledgeFinder-II---Glossary[KnowledgeFinder II- Glossary]
 * link:KnowledgeFinder-II---Licenses[KnowledgeFinder II- Licenses]
 
