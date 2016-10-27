@@ -94,31 +94,7 @@ Complete documentation:
 Publications
 ~~~~~~~~~~~~
 
+* https://github.com/KnowledgeFinder/wiki-attachments/blob/master/KnowledgeFinder/LimaEfrain_Visualisierung_Spanish.pdf[Lima, Efrain: "Aplicación web para la visualización del
+conocimiento del Centro Aeroespacial Alemán", 2014]
 * http://elib.dlr.de/82504/[Schäfer, Thorsten: "Semantische Suche in
 Wissensportalen", 2013]
-
-////
-** KnowledgeFinder II
-*** link:KnowledgeFinder-II---Documentation[KnowledgeFinderII - Documentation]
-**** link:KnowledgeFinder-II---Architectural-Overview[KnowledgeFinderII - Architectural Overview]
-***** link:Architecture-Constraints[ArchitectureConstraints]
-***** link:Building-Block-View[Building Block View]
-***** link:Deployment-View[Deployment View]
-***** link:Runtime-View[Runtime View]
-***** link:System-Scope-and-Context[System Scope andContext]
-**** link:KnowledgeFinder-II---Administration-Documentation[KnowledgeFinderII - Administration Documentation]
-**** link:KnowledgeFinder-II---Developer-Documentation[KnowledgeFinderII - Developer Documentation]
-***** link:KnowledgeFinder-II---Prerequisites[KnowledgeFinderII - Prerequisites]
-***** link:KnowledgeFinder-II---Release-management[KnowledgeFinderII - Release management]
-**** link:KnowledgeFinder-II---User-Documentation[KnowledgeFinderII - User Documentation]
-**** link:KnowledgeFinder-II---Glossary[KnowledgeFinder II- Glossary]
-**** link:KnowledgeFinder-II---Licenses[KnowledgeFinder II- Licenses]
-*** https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki[KnowledgeFinderII - Dataimport]
-*** https://github.com/KnowledgeFinder/knowledgefinder-webservice/wiki[KnowledgeFinderII - Liferay Webservice]
-*** https://github.com/KnowledgeFinder/knowledgefinder-webservice/wiki[KnowledgeFinder II- Frontend]
-*** link:KnowledgeFinder-II---Instances[KnowledgeFinder II- Instances]
-**** link:Example-configuration[Example configuration]
-**** link:STRADA[STRADA]
-*** link:Contribution[Contribution]
-**** link:Code-Guidelines[Code Guidelines]
-////
