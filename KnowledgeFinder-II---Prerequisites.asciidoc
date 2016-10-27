@@ -44,6 +44,6 @@ Git (VersionControllSystem) +
 * Any tool to clone git projects (one is included in current release of
 eclipse(Neon))
 * clone the repository from our github at
-https://github.com/KnowledgeFinder/KnowledgeFinderCore
+https://github.com/KnowledgeFinder/knowledgefinder-core
 * you can import the projects in eclipse via the "Existing Maven
 project" wizard. Chose under Advanced the name pattern with <groupid>.<artifactid>

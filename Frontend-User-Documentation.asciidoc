@@ -3,7 +3,7 @@
 [<<simple-search, Simple search>>] [<<matched-phrase-search, Matched phrase search>>]
 [<<disjunctive-search, Disjunctive search>>] [<<conjunctive-search, Conjunctive search>>] [<<exclusive-search, Exclusive search>>] [<<wildcard-searches, Wildcard searches>>] [<<fuzzy-search, Fuzzy search>>]
 
-:imagesdir: https://github.com/DLR-SC/wiki-attachments/blob/master/KnowledgeFinder
+:imagesdir: https://github.com/KnowledgeFinder/wiki-attachments/blob/master/KnowledgeFinder
 
 image:search.png[search bar]
 

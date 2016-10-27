@@ -2,7 +2,7 @@ ifdef::env-github[]
 :note-caption: :information_source:
 endif::[]
 
-:imagesdir: https://github.com/DLR-SC/wiki-attachments/blob/master/KnowledgeFinder
+:imagesdir: https://github.com/KnowledgeFinder/wiki-attachments/blob/master/KnowledgeFinder
 
 :toc:
 :toc-placement!:

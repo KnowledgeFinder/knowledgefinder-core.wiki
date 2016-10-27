@@ -8,9 +8,9 @@ endif::[]
 
 WARNING: Before starting, please make sure you already set up the general
 KnowledgeFinder requirements:
-https://github.com/KnowledgeFinder/KnowledgeFinderCore/wiki/KnowledgeFinder-II---Prerequisites[KnowledgeFinder II- Prerequisites].
+https://github.com/KnowledgeFinder/knowledgefinder-core/wiki/KnowledgeFinder-II---Prerequisites[KnowledgeFinder II- Prerequisites].
 Also this portlet requires a instance of
-link:https://github.com/DLR-SC/KnowledgeFinderWebservice/wiki[KnowledgeFinderII - Liferay Webservice] running on the same machine.
+link:https://github.com/KnowledgeFinder/knowledgefinder-webservice/wiki[KnowledgeFinderII - Liferay Webservice] running on the same machine.
 
 
 toc::[]
@@ -45,7 +45,7 @@ the above command will install all the listed modules.
 *Checkout  parent project (if not already done)*
 
 If not already done clone the repository at
-https://github.com/KnowledgeFinder/KnowledgeFinderWebservice[https://github.com/KnowledgeFinder/KnowledgeFinderWebservice]
+https://github.com/KnowledgeFinder/knowledgefinder-webservice[https://github.com/KnowledgeFinder/knowledgefinder-webservice]
 
 NOTE: To build the project another settings configuration project is needed.
 For a list see link:KnowledgeFinder-II---Instances[KnowledgeFinder II - Instances]
@@ -63,7 +63,7 @@ There are several themes to choose from:
 
 Make sure the the module _de.dlr.knowledgefinderII.webapp.frontend_ is used:
 
-*KnowledgeFinderWebservice/pom.xml*
+*knowledgefinder-webservice/pom.xml*
 
 [source,theme, xml:,Default;,brush:,xml;,gutter:,false]
 ----
