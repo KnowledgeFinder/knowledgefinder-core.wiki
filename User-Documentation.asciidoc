@@ -1,7 +1,7 @@
 This is the general user documentation for KnowledgeFinder. Here you
 can find the general information. Further details can be found here:
 
-* link:User-Documentation[Dataimport - User Documentation]
-* link:User-Documentation[Liferay Webservice - User Documentation]
-* link:Frontend---User-Documentation[Frontend - User Documentation]
+* link:https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki/User-Documentation[Dataimport - User Documentation]
+* link:https://github.com/KnowledgeFinder/knowledgefinder-webservice/wiki/User-Documentation[Liferay Webservice - User Documentation]
+* link:https://github.com/KnowledgeFinder/knowledgefinder-webservice/wiki/Frontend---User-Documentation[Frontend - User Documentation]
 
