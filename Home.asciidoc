@@ -4,7 +4,7 @@ Main End-User Features
 
 The KnowledgeFinder project provides a base software which is
 adaptable to different use cases. It provides a list of features which
-can be easily modified to fit the current need. The link:Frontend-User-Documentation[Frontend - User Documentation] throws light on the following topics
+can be easily modified to fit the current need. The link:https://github.com/KnowledgeFinder/knowledgefinder-webservice/wiki/Frontend---User-Documentation[Frontend - User Documentation] throws light on the following topics
 
 * Full-text search
 
