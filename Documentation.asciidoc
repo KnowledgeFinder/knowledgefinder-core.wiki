@@ -5,18 +5,9 @@ find the general information.
 Documentation
 ~~~~~~~~~~~~~
 
-* link:Architectural-Overview[KnowledgeFinder - Architectural Overview]
-* link:Developer-prerequisites-and-release-management[KnowledgeFinder - Developer prerequisites and release management]
-* link:Glossary[KnowledgeFinder- Glossary]
-* link:Licenses[KnowledgeFinder- Licenses]
-
-////
-* link:Developer-Documentation[KnowledgeFinder
-II - Developer Documentation]
-** link:Prerequisites[KnowledgeFinder
-II - Prerequisites]
-** link:Release-management[KnowledgeFinder
-II - Release management]
-////
+* link:Architectural-Overview[Architectural Overview]
+* link:Developer-prerequisites-and-release-management[Developer prerequisites and release management]
+* link:Glossary[Glossary]
+* link:Licenses[Licenses]
 
 
