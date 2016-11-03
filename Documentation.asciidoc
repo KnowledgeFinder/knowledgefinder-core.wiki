@@ -6,7 +6,8 @@ Documentation
 ~~~~~~~~~~~~~
 
 * link:Architectural-Overview[Architectural Overview]
-* link:Developer-prerequisites-and-release-management[Developer prerequisites and release management]
+* link:Developer-prerequisites[Developer prerequisites]
+* link:Release-management[Release management]
 * link:Glossary[Glossary]
 * link:Licenses[Licenses]
 
