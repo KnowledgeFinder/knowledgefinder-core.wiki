@@ -1,4 +1,4 @@
-This is the general user documentation for KnowledgeFinderII. Here you
+This is the general user documentation for KnowledgeFinder. Here you
 can find the general information. Further details can be found here:
 
 * link:Dataimport---User-Documentation[Dataimport - User Documentation]

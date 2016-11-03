@@ -1,4 +1,4 @@
-The Visualization the project KnowledgeFinder II provides a Liferay portlet which shows the information obtained using KnowledgeFinder II - Liferay Webservice in a metadata-Graph.
+The Visualization the project KnowledgeFinder provides a Liferay portlet which shows the information obtained using KnowledgeFinder - Liferay Webservice in a metadata-Graph.
 
 Features
 ~~~~~~~~

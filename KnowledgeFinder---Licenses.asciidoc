@@ -1,7 +1,7 @@
 
 
 
-[[KnowledgeFinderII-Licenses-ProjectsLicense]]
+[[KnowledgeFinder-Licenses-ProjectsLicense]]
 Projects License
 ----------------
 

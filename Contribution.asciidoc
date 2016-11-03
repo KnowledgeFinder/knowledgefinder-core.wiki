@@ -29,7 +29,7 @@ improve it. To cite "Yonik Seeley's (Solr committer) Law of Patches"
 
 To set up your developing environment please see at the development
 documentation
-link:KnowledgeFinder-II---Developer-Documentation[KnowledgeFinder
+link:KnowledgeFinder---Developer-Documentation[KnowledgeFinder
 II - Developer Documentation]
 
 == Making changes

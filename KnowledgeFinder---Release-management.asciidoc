@@ -11,13 +11,13 @@ endif::[]
 == How to increment the release number
 === Project change
 
-Change in project, which does not require a change in KnowledgeFinderII itself: Increase `<ProjectVersion>`
+Change in project, which does not require a change in KnowledgeFinder itself: Increase `<ProjectVersion>`
 
 IMPORTANT: Eg: Changing the configuration of a filter. This would result in a switch from 1.1.4 X to 1.1.5 X for project X. Other projects won't be influenced. 
 
 == Minor KnowledgeFinder update
 
-Change in KnowledgeFinderII: Increase `<MinorKnowledgeFinderVersion>`, reset `<ProjectVersion>` to 0
+Change in KnowledgeFinder: Increase `<MinorKnowledgeFinderVersion>`, reset `<ProjectVersion>` to 0
 
 IMPORTANT: Eg: Added new filter type. This would result in a switch from 1.1.4 X to 1.2.0 X. This would happen for all projects
 
@@ -33,7 +33,7 @@ IMPORTANT: Eg: Swtiched to another visualisation framework. This would result in
 Here are some special examples which shall explain how this works in
 more complicated szenarios:
 
-Change in KnowledgeFinderII and in project: Increase
+Change in KnowledgeFinder and in project: Increase
 `<MinorKnowledgeFinderVersion>`, reset `<ProjectVersion>` to 0, increase
 `<ProjectVersion>` only for changed project.
 
@@ -41,7 +41,7 @@ IMPORTANT: Eg: Added new filter type and use it in project X, but not in
 project Y. This would result in a switch from 1.1.4 X to 1.2.1 X for
 project X, and from 1.1.4 Y to 1.2.0 Y for project Y
 
-Major change in KnowledgeFinderII and in project: Increase
+Major change in KnowledgeFinder and in project: Increase
 `<MajorKnowledgeFinderVersion>`, reset `<MinorKnowledgeFinderVersion>`
 to 0, reset `<ProjectVersion>` to 0, increase `<ProjectVersion>` only
 for changed project.

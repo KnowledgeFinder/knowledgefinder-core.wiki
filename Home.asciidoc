@@ -1,8 +1,8 @@
-[[KnowledgeFinderII-MainEnd-UserFeatures]]
+[[KnowledgeFinder-MainEnd-UserFeatures]]
 Main End-User Features
 ~~~~~~~~~~~~~~~~~~~~~~
 
-The KnowledgeFinder II project provides a base software which is
+The KnowledgeFinder project provides a base software which is
 adaptable to different use cases. It provides a list of features which
 can be easily modified to fit the current need. The link:Frontend-User-Documentation[Frontend - User Documentation] throws light on the following topics
 
@@ -14,7 +14,7 @@ can be easily modified to fit the current need. The link:Frontend-User-Documenta
 
 For more information see <<complete-documentation, Complete documentation>>
 
-[[KnowledgeFinderII-Subsystems]]
+[[KnowledgeFinder-Subsystems]]
 Subsystems
 ~~~~~~~~~~
 
@@ -29,22 +29,22 @@ and configuration for the differents instances and new requirements.
 Complete documentation:
 ~~~~~~~~~~~~~~~~~~~~~~~
 
-[[KnowledgeFinderII-documentation]]
-* link:KnowledgeFinder-II---Documentation[KnowledgeFinder II - Overview]
+[[KnowledgeFinder-documentation]]
+* link:KnowledgeFinder---Documentation[KnowledgeFinder - Overview]
 
-[[KnowledgeFinderII-data-import]]
-* https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki[KnowledgeFinderII - Dataimport]
+[[KnowledgeFinder-data-import]]
+* https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki[KnowledgeFinder - Dataimport]
 
-[[KnowledgeFinderII-liferay-webservice]]
-* https://github.com/KnowledgeFinder/knowledgefinder-webservice/wiki[KnowledgeFinderII - Liferay Webservice]
+[[KnowledgeFinder-liferay-webservice]]
+* https://github.com/KnowledgeFinder/knowledgefinder-webservice/wiki[KnowledgeFinder - Liferay Webservice]
 
-[[KnowledgeFinderII-frontend]]
-* link:KnowledgeFinder-II---Frontend[KnowledgeFinder II- Frontend]
-* link:KnowledgeFinder-II---Instances[KnowledgeFinder II- Instances]
+[[KnowledgeFinder-frontend]]
+* link:KnowledgeFinder---Frontend[KnowledgeFinder- Frontend]
+* link:KnowledgeFinder---Instances[KnowledgeFinder- Instances]
 * link:Code-Guidelines[Code Guidelines]
 * link:Contribution[Contribution]
 
-[[KnowledgeFinderII-Publications]]
+[[KnowledgeFinder-Publications]]
 Publications
 ~~~~~~~~~~~~
 

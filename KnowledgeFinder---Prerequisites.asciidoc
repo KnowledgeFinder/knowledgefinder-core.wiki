@@ -3,7 +3,7 @@ ifdef::env-github[]
 :warning-caption: :warning: 
 endif::[]
 
-This is the general getting started section of the developer documentation for KnowledgeFinderII. 
+This is the general getting started section of the developer documentation for KnowledgeFinder. 
 
 Installation of prerequisites
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

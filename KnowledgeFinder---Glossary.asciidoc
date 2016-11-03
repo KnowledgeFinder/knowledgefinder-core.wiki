@@ -1,8 +1,8 @@
 
 On this page you find the terms (and definitions) that should be used in
-the KnowledgeFinder II Project.
+the KnowledgeFinder Project.
 
-[[KnowledgeFinderII-Glossary-Projects]]
+[[KnowledgeFinder-Glossary-Projects]]
 Projects
 ~~~~~~~~
 
@@ -19,7 +19,7 @@ Projects
 
 
 
-[[KnowledgeFinderII-Glossary-Filter]]
+[[KnowledgeFinder-Glossary-Filter]]
 Filter
 ~~~~~~
 
@@ -35,7 +35,7 @@ Filter
 level is 0
 |=======================================================================
 
-[[KnowledgeFinderII-Glossary-Document]]
+[[KnowledgeFinder-Glossary-Document]]
 Document
 ~~~~~~~~
 

@@ -17,17 +17,17 @@ image:Level1.png[]
 == Solr Index
 This subsystem is responsible for importing the information from the SVN repositories in a SolrIndex and supling it using an API.
 
-NOTE: More information link:[KnowledgeFinder II - Solr Index]
+NOTE: More information link:[KnowledgeFinder - Solr Index]
 
 == Webservice
 This subsystem provides a webservice to read the data from a SolrIndex.
 
-NOTE: More information link:[KnowledgeFinder II - Liferay Webservice]
+NOTE: More information link:[KnowledgeFinder - Liferay Webservice]
 
 == Visualization
 This subsystem provides a porlet to show (with graphic elements) the information obteined from the webservice.
 
-NOTE: More information link:[KnowledgeFinder II - Visualization]
+NOTE: More information link:[KnowledgeFinder - Visualization]
 
 = Level 2
 == Building Block - Solr Index

@@ -3,7 +3,7 @@
 toc::[]
 
 This project should give a general overview how to configure the
-dataimport for KnowledgeFinderII.
+dataimport for KnowledgeFinder.
 
 In the first section is described how to configure it on your system.
 The other parts should give you a deeper understanding of how this

@@ -1,4 +1,4 @@
-The Architectural structure of KnowledgeFinder II is explained in the following perspectives:
+The Architectural structure of KnowledgeFinder is explained in the following perspectives:
 
 - link:System-Scope-and-Context[System Scope and Context]
 
