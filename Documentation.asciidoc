@@ -1,0 +1,22 @@
+This is the general documentation for KnowledgeFinder. Here you can
+find the general information.
+
+[[KnowledgeFinder-Documentation-Documentation]]
+Documentation
+~~~~~~~~~~~~~
+
+* link:Architectural-Overview[KnowledgeFinder - Architectural Overview]
+* link:Developer-prerequisites-and-release-management[KnowledgeFinder - Developer prerequisites and release management]
+* link:Glossary[KnowledgeFinder- Glossary]
+* link:Licenses[KnowledgeFinder- Licenses]
+
+////
+* link:Developer-Documentation[KnowledgeFinder
+II - Developer Documentation]
+** link:Prerequisites[KnowledgeFinder
+II - Prerequisites]
+** link:Release-management[KnowledgeFinder
+II - Release management]
+////
+
+

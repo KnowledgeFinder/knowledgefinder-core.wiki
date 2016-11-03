@@ -30,7 +30,7 @@ Complete documentation:
 ~~~~~~~~~~~~~~~~~~~~~~~
 
 [[KnowledgeFinder-documentation]]
-* link:KnowledgeFinder---Documentation[KnowledgeFinder - Overview]
+* link:Documentation[KnowledgeFinder - Overview]
 
 [[KnowledgeFinder-data-import]]
 * https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki[KnowledgeFinder - Dataimport]
@@ -39,8 +39,8 @@ Complete documentation:
 * https://github.com/KnowledgeFinder/knowledgefinder-webservice/wiki[KnowledgeFinder - Liferay Webservice]
 
 [[KnowledgeFinder-frontend]]
-* link:KnowledgeFinder---Frontend[KnowledgeFinder- Frontend]
-* link:KnowledgeFinder---Instances[KnowledgeFinder- Instances]
+* link:Frontend[KnowledgeFinder- Frontend]
+* link:Instances[KnowledgeFinder- Instances]
 * link:Code-Guidelines[Code Guidelines]
 * link:Contribution[Contribution]
 

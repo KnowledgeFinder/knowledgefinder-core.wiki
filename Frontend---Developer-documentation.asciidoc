@@ -8,7 +8,7 @@ endif::[]
 
 WARNING: Before starting, please make sure you already set up the general
 KnowledgeFinder requirements:
-https://github.com/KnowledgeFinder/knowledgefinder-core/wiki/KnowledgeFinder---Prerequisites[KnowledgeFinder- Prerequisites].
+https://github.com/KnowledgeFinder/knowledgefinder-core/wiki/Prerequisites[KnowledgeFinder- Prerequisites].
 Also this portlet requires a instance of
 link:https://github.com/KnowledgeFinder/knowledgefinder-webservice/wiki[KnowledgeFinder - Liferay Webservice] running on the same machine.
 
@@ -48,7 +48,7 @@ If not already done clone the repository at
 https://github.com/KnowledgeFinder/knowledgefinder-webservice[https://github.com/KnowledgeFinder/knowledgefinder-webservice]
 
 NOTE: To build the project another settings configuration project is needed.
-For a list see link:KnowledgeFinder---Instances[KnowledgeFinder - Instances]
+For a list see link:Instances[KnowledgeFinder - Instances]
 
 On this site the already included example configuration is used to describe the configuration
 
@@ -75,7 +75,7 @@ Make sure the the module _de.dlr.knowledgefinderII.webapp.frontend_ is used:
 ...
 ----
 
-otherwise see link:Liferay-Webservice---Get-Started#LiferayWebservice-GetStarted-buildproject[Liferay
+otherwise see link:Get-Started#LiferayWebservice-GetStarted-buildproject[Liferay
 Webservice - Get Started] to build frontend together with the webservice
 
 To build the theme: replace flavor with the name of the theme i.e. dlr
@@ -95,7 +95,7 @@ If Maven runs out of memory set the environment variable `MAVEN_OPTS` e.g. to `-
 
 *Add auto deploy*
 
-see link:Liferay-Webservice---Get-Started#LiferayWebservice-GetStarted-autodeploy[Liferay
+see link:Get-Started#LiferayWebservice-GetStarted-autodeploy[Liferay
 Webservice - Get Started] to build frontend portlet together with the
 webservice
 
@@ -117,7 +117,7 @@ If Maven runs out of memory set the environment variable `MAVEN_OPTS` e.g. to `-
 == Configure Webservice
 
 This portlet requires an instance of
-link:KnowledgeFinder---Liferay-Webservice[KnowledgeFinder
+link:Liferay-Webservice[KnowledgeFinder
 II - Liferay Webservice] running on the same machine or the server have
 to set headers needed for "Cross-origin resource sharing"
 
@@ -136,7 +136,7 @@ urlNodes=get-nodes/
 == Install Portlets and Theme
 
 . start Liferay Server (see
-link:Liferay-Webservice---Get-Started#LiferayWebservice-GetStarted-startLiferayServer[Liferay
+link:Get-Started#LiferayWebservice-GetStarted-startLiferayServer[Liferay
 Webservice - Get Started])
 . log into the portal
 . deploy werservice and frontend portlets, as well as the theme (see
