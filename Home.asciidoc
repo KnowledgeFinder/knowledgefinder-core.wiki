@@ -41,7 +41,7 @@ Complete documentation:
 [[KnowledgeFinder-frontend]]
 * https://github.com/KnowledgeFinder/knowledgefinder-webservice/wiki[KnowledgeFinder - Frontend]
 
-* link:Instances[KnowledgeFinder- Instances]
+* link:Instances[KnowledgeFinder - Instances]
 * link:Code-Guidelines[Code Guidelines]
 * link:Contribution[Contribution]
 
