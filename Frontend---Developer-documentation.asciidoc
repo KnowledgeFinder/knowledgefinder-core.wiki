@@ -52,13 +52,6 @@ For a list see link:Instances[KnowledgeFinder - Instances]
 
 On this site the already included example configuration is used to describe the configuration
 
-There are several themes to choose from:
-
-* https://svn.sistec.dlr.de/svn/KnowledgeFinder/Projects/STRADA/trunk/de.dlr.knowledgefinderII.webapp.theme.strada
-(https://svn-dmz.sistec.dlr.de/svn/KnowledgeFinder/Projects/STRADA/trunk/de.dlr.knowledgefinderII.webapp.theme.strada[DMZ])
-* https://svn.sistec.dlr.de/svn/KnowledgeFinder/Core/trunk/de.dlr.knowledgefinderII.webapp.theme.dlr
-(https://svn-dmz.sistec.dlr.de/svn/KnowledgeFinder/Core/trunk/de.dlr.knowledgefinderII.webapp.theme.dlr[DMZ])
-
 *Build project*
 
 Make sure the the module _de.dlr.knowledgefinderII.webapp.frontend_ is used:
