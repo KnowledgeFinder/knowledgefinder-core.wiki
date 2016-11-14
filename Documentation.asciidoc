@@ -5,10 +5,17 @@ find the general information.
 Documentation
 ~~~~~~~~~~~~~
 
-* link:Architectural-Overview[Architectural Overview]
+*link:Architectural-Overview[Architectural Overview]*
+
+*link:Administration-Documentation[Administration Documentation]*
+
+*Devloper Documentation*
+
 * link:Prerequisites[Developer prerequisites]
 * link:Release-management[Release management]
-* link:Glossary[Glossary]
-* link:Licenses[Licenses]
+
+*link:Glossary[Glossary]*
+
+*link:Licenses[Licenses]*
 
 
