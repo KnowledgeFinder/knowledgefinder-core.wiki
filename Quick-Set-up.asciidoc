@@ -1,0 +1,6 @@
+To set up the whole KnowledgeFinder Project follow the following tutorials:
+
+* link:Prerequisites[Prerequisites]
+* link:https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki/Get-started[Dataimport]
+* link:https://github.com/KnowledgeFinder/knowledgefinder-webservice/wiki/Liferay-Webservice---Developer-documentation[Webservice]
+* link:https://github.com/KnowledgeFinder/knowledgefinder-webservice/wiki/Frontend---Get-started[Frontend]
