@@ -2,9 +2,9 @@ This is the general administration documentation for KnowledgeFinder.
 Here you can find the general information. Further details can be found
 here:
 
-* link:https://github.com/KnowledgeFinder/knowledgefinder-webservice/wiki/Administration-Documentation[LiferayWebservice - Administration Documentation]
+* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Administration-Documentation[LiferayWebservice - Administration Documentation]
 * link:https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki/Administration-Documentation[Dataimport- Administration Documentation]
-* link:https://github.com/KnowledgeFinder/knowledgefinder-webservice/wiki/Frontend---Administration-Documentation[Frontend- Administration Documentation]
+* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Frontend---Administration-Documentation[Frontend- Administration Documentation]
 
 A list of configuration projects can be found at
 link:Instances[KnowledgeFinder -
