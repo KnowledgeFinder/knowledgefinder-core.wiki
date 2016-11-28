@@ -50,6 +50,6 @@ Publications
 ~~~~~~~~~~~~
 
 * https://github.com/KnowledgeFinder/wiki-attachments/blob/master/KnowledgeFinder/LimaEfrain_Visualisierung_Spanish.pdf[Lima, Efrain: "Aplicación web para la visualización del
-conocimiento del Centro Aeroespacial Alemán", 2014]
+conocimiento del Centro Aeroespacial Alemán", 2014] (Source of thesis and matching slides: https://github.com/efrain70)
 * http://elib.dlr.de/82504/[Schäfer, Thorsten: "Semantische Suche in
 Wissensportalen", 2013]
