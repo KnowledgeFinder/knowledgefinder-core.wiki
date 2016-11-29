@@ -49,3 +49,7 @@ for changed project.
 IMPORTANT: Eg: Updated SolR version, which results not in code changes, but
 all configurations would have to be updated. This would result in a
 switch from 1.1.4 X to 2.0.1 X. This would happen for all projects.
+
+== Branching model
+
+We use the model described http://nvie.com/posts/a-successful-git-branching-model/[here].
