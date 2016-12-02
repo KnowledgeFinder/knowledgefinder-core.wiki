@@ -48,5 +48,6 @@ Guidelines]
 * The project should pass existing tests
 * it would be nice if you provide unit test to demonstrate bugs, fixes
 and features
+* Take in account our link:Non-Functional-Requirements[non-functional requirements].
 
 Finally create or update your pull request
