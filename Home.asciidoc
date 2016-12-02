@@ -25,6 +25,20 @@ and configuration for the differents instances and new requirements.
 * Frontend
 * Liferay Webservice
 
+[[Technology]]
+Technology
+~~~~~~~~~~
+
+This project is written in Java and JavaScript (Frontend). And uses the following frameworks:
+
+* Apache Solr: Indexing and search
+* NodeJS / D3: GUI
+* Maven: Build and deploy
+
+For more information see the set up section in the development guides of the subsystems: https://github.com/KnowledgeFinder/knowledgefinder-core/wiki/Quick-Set-up[Quick Set Up]
+
+The KnowledgeFinder backend runs on Linux and Windows. The frontend in Firefox.
+
 [[complete-documentation]]
 Complete documentation:
 ~~~~~~~~~~~~~~~~~~~~~~~
