@@ -9,8 +9,7 @@ Documentation
 
 *link:Administration-Documentation[Administration Documentation]*
 
-Developer Documentation
-~~~~~~~~~~~~~~~~~~~~~~~
+*Developer Documentation*
 
 * link:Prerequisites[Developer prerequisites]
 * link:Release-management[Release management]
