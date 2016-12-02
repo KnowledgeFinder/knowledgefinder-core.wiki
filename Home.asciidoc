@@ -4,7 +4,7 @@ Main End-User Features
 
 The KnowledgeFinder project provides a base software which is
 adaptable to different use cases. It provides a list of features which
-can be easily modified to fit the current need. The link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Frontend---User-Documentation[Frontend - User Documentation] throws light on the following topics
+can be easily modified to fit the current need. The link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Frontend-User-Documentation[Frontend - User Documentation] throws light on the following topics
 
 * Full-text search
 
@@ -36,10 +36,10 @@ Complete documentation:
 * https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki[KnowledgeFinder - Dataimport]
 
 [[KnowledgeFinder-liferay-webservice]]
-* https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki[KnowledgeFinder - Liferay Webservice]
+* https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Webservice[KnowledgeFinder - Webservice]
 
 [[KnowledgeFinder-frontend]]
-* https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki[KnowledgeFinder - Frontend]
+* https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Frontend[KnowledgeFinder - Frontend]
 
 * link:Instances[KnowledgeFinder - Instances]
 * link:Code-Guidelines[Code Guidelines]
