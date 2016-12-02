@@ -11,8 +11,10 @@ Documentation
 
 *Developer Documentation*
 
-* link:Prerequisites[Developer prerequisites]
+* link:Prerequisites[Developer Prerequisites]
 * link:Release-management[Release management]
+
+*link:User-Documentation[User Documentation]*
 
 *link:Glossary[Glossary]*
 
