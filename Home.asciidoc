@@ -29,9 +29,10 @@ Technology
 
 This project is written in Java and JavaScript (Frontend). And uses the following frameworks:
 
-* Data import, indexing and search: Apache Solr 
-* Frontend: NodeJS / D3
-* Build and deploy: Maven
+* Data import, indexing and search: https://lucene.apache.org/solr/[Apache Solr]
+* Webservice / Frontend: https://www.liferay.com/de[Liferay]
+* Frontend: http://getbootstrap.com/[Bootstrap], https://d3js.org/[D3.js], http://jquery.com/[jQuery], https://nodejs.org/en/[NodeJS] 
+* Build and deploy: http://maven.apache.org/[Maven]
 
 For more information see the set up section in the development guides of the subsystems: https://github.com/KnowledgeFinder/knowledgefinder-core/wiki/Quick-Set-up[Quick Set Up]
 
