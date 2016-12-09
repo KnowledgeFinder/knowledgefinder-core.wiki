@@ -1,7 +1,11 @@
-* General Developer Documentaion
-** link:Prerequisites[Developer Prerequisites]
-** link:Release-Number-Management[Release Number Management]
-** link:Non-Functional-Requirements[Non Functional Requirements]
+This is the general user documentation for KnowledgeFinder. Here you can find the general information: 
+
+* link:Prerequisites[Developer Prerequisites]
+* link:Release-Number-Management[Release Number Management]
+* link:Non-Functional-Requirements[Non Functional Requirements]
+
+Further details can be found here:
+
 * link:https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki/Developer-Documentation[Dataimport - Developer Documentation]
 * link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Webservice-Developer-Documentation[Webservice - Developer Documentation]
 * link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Frontend-Developer-Documentation[Frontend - Developer Documentation]
