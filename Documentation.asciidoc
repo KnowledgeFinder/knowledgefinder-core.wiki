@@ -12,7 +12,7 @@ Documentation
 *Developer Documentation*
 
 * link:Prerequisites[Developer Prerequisites]
-* link:Release-number-management[Release number management]
+* link:Release-Number-Management[Release Number Management]
 
 *link:User-Documentation[User Documentation]*
 
