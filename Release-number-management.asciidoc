@@ -1,0 +1,28 @@
+ifdef::env-github[]
+:note-caption: :information_source:
+:important-caption: :gear:  
+endif::[]
+
+== How to build the release number
+
+ <MajorChanges>.<MinorChanges>.<Bugfixes>
+
+== How to increment the release number
+=== Bugfixes
+
+For Bugfixes and correction of typos: Increase `<Bugfixes>`
+
+IMPORTANT: Eg: This would result in a switch from 1.1.4 to 1.1.5.
+
+== Minor KnowledgeFinder update
+
+Change in KnowledgeFinder: Increase `<MinorChanges>`, reset `<Bugfixes>` to 0
+
+IMPORTANT: Eg: Added new filter type. This would result in a switch from 1.1.4 to 1.2.0.
+
+== Major KnowledgeFinder update
+
+Major change in KnowledgeFinder: Increase `<MajorChanges>`, reset `<MinorChanges>`
+to 0, reset `<Bugfixes>` to 0
+
+IMPORTANT: Eg: Swtiched to another visualisation framework. This would result in a switch from 1.1.4 to 2.0.0.
