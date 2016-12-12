@@ -36,7 +36,7 @@ This project is written in Java and JavaScript (Frontend). And uses the followin
 
 For more information see the set up section in the development guides of the subsystems: https://github.com/KnowledgeFinder/knowledgefinder-core/wiki/Quick-Set-up[Quick Set Up]
 
-The KnowledgeFinder backend runs on Linux and Windows. The frontend in Firefox.
+The KnowledgeFinder backend runs on Linux and Windows. The frontend in Firefox, Chrome and Opera.
 
 [[complete-documentation]]
 Complete documentation:
