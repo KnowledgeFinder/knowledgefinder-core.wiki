@@ -3,26 +3,27 @@ ifdef::env-github[]
 :important-caption: :gear:  
 endif::[]
 
+The https://github.com/KnowledgeFinder/knowledgefinder-core[knowledgefinder-core], https://github.com/KnowledgeFinder/knowledgefinder-dataimport[knowledgefinder-dataimport] and the https://github.com/KnowledgeFinder/knowledgefinder-webapp[knowledgefinder-webapp] are always released together. Therefor they always have the same release number. The https://github.com/KnowledgeFinder/knowledgefinder-config-example[example project] has its own release number.
+
 == How to build the release number
 
- <MajorChanges>.<MinorChanges>.<Bugfixes>
+ <ConfigurationBreakingChanges>.<NewFeatures>.<Bugfixes>
 
 == How to increment the release number
 === Bugfixes
 
 For Bugfixes and correction of typos: Increase `<Bugfixes>`
 
-IMPORTANT: Eg: This would result in a switch from 1.1.4 to 1.1.5.
+IMPORTANT: A bugfix would result in a switch from 1.1.4 to 1.1.5.
 
-== Minor KnowledgeFinder update
+== New Features
 
-Change in KnowledgeFinder: Increase `<MinorChanges>`, reset `<Bugfixes>` to 0
+New Features are added to KnowledgeFinder, but previous configuration projects still work: Increase `<NewFeatures>`, reset `<Bugfixes>` to 0
 
-IMPORTANT: Eg: Added new filter type. This would result in a switch from 1.1.4 to 1.2.0.
+IMPORTANT: A new feature would result in a switch from 1.1.4 to 1.2.0.
 
-== Major KnowledgeFinder update
+== Configuration Breaking Changes
 
-Major change in KnowledgeFinder: Increase `<MajorChanges>`, reset `<MinorChanges>`
-to 0, reset `<Bugfixes>` to 0
+Changes in KnowledgeFinder, which break the configuration projects. (The configuration projects NEED to be adapted): Increase `<ConfigurationBreakingChanges>`, reset `<NewFeatures>` to 0, reset `<Bugfixes>` to 0
 
-IMPORTANT: Eg: Swtiched to another visualisation framework. This would result in a switch from 1.1.4 to 2.0.0.
+IMPORTANT: A change in the way the Frontend is configured would result in a switch from 1.1.4 to 2.0.0.
