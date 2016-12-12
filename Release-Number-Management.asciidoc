@@ -20,7 +20,7 @@ IMPORTANT: A bugfix would result in a switch from 1.1.4 to 1.1.5.
 
 New Features are added to KnowledgeFinder, but previous configuration projects still work: Increase `<NewFeatures>`, reset `<Bugfixes>` to 0
 
-IMPORTANT: A new feature would result in a switch from 1.1.4 to 1.2.0.
+IMPORTANT: A new filter type would result in a switch from 1.1.4 to 1.2.0.
 
 == Configuration Breaking Changes
 
