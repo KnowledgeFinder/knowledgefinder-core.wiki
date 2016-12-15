@@ -5,8 +5,8 @@ Subsystems
 This project is divided in three modules to facilitate the adaptation
 and configuration for the differents instances and new requirements.
 
-* Data import
-* Frontend
+* Dataimport
+* Portlet
 * Liferay Webservice
 
 [[KnowledgeFinder-MainEnd-UserFeatures]]
@@ -15,7 +15,7 @@ Main End-User Features
 
 The KnowledgeFinder project provides a base software which is
 adaptable to different use cases. It provides a list of features which
-can be easily modified to fit the current need. The link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Frontend-User-Documentation[Frontend - User Documentation] throws light on the following topics
+can be easily modified to fit the current need. The link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Portlet-User-Documentation[Portlet - User Documentation] throws light on the following topics
 
 * Full-text search
 * Visual Data Exploration
@@ -30,8 +30,8 @@ Technology
 This project is written in Java and JavaScript (Frontend). And uses the following frameworks:
 
 * Data import, indexing and search: https://lucene.apache.org/solr/[Apache Solr]
-* Webservice / Frontend: https://www.liferay.com/de[Liferay]
-* Frontend: http://getbootstrap.com/[Bootstrap], https://d3js.org/[D3.js], http://jquery.com/[jQuery], https://nodejs.org/en/[NodeJS] 
+* Webservice / Portlet: https://www.liferay.com/de[Liferay]
+* Portlet: http://getbootstrap.com/[Bootstrap], https://d3js.org/[D3.js], http://jquery.com/[jQuery], https://nodejs.org/en/[NodeJS] 
 * Build and deploy: http://maven.apache.org/[Maven]
 
 For more information see the set up section in the development guides of the subsystems: https://github.com/KnowledgeFinder/knowledgefinder-core/wiki/Quick-Set-up[Quick Set Up]
@@ -52,7 +52,7 @@ Complete documentation:
 * https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Webservice[KnowledgeFinder - Webservice]
 
 [[KnowledgeFinder-frontend]]
-* https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Frontend[KnowledgeFinder - Frontend]
+* https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Frontend[KnowledgeFinder - Portlet]
 
 * link:Instances[KnowledgeFinder - Instances]
 * link:Code-Guidelines[Code Guidelines]
