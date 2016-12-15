@@ -2,23 +2,6 @@
 On this page you find the terms (and definitions) that should be used in
 the KnowledgeFinder Project.
 
-[[KnowledgeFinder-Glossary-Projects]]
-Projects
-~~~~~~~~
-
-[cols=",",]
-|============================================================
-|dataimport |everything concerning solr
-|dataimport.config |solr configuration
-|dataimport.utils |custom dataimport handler & transformer
-|webapp |erverything concering Lifray
-|webapp.webservice |lifray webservice to expose meta data
-|webapp.frontend |lifray frontend plugin to display meta data
-|webapp.theme |stlying of the liferay fontend (incl. plugin)
-|============================================================
-
-
-
 [[KnowledgeFinder-Glossary-Filter]]
 Filter
 ~~~~~~
