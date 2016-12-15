@@ -4,7 +4,7 @@ here:
 
 * link:https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki/Administration-Documentation[Dataimport - Administration Documentation]
 * link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Webservice-Administration-Documentation[Webservice - Administration Documentation]
-* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Frontend-Administration-Documentation[Frontend - Administration Documentation]
+* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Portlet-Administration-Documentation[Portlet - Administration Documentation]
 
 A list of configuration projects can be found at
 link:Instances[KnowledgeFinder -
