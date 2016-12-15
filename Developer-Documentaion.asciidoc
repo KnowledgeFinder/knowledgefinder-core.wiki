@@ -8,4 +8,4 @@ Further details can be found here:
 
 * link:https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki/Developer-Documentation[Dataimport - Developer Documentation]
 * link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Webservice-Developer-Documentation[Webservice - Developer Documentation]
-* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Frontend-Developer-Documentation[Frontend - Developer Documentation]
+* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Portlet-Developer-Documentation[Portlet - Developer Documentation]
