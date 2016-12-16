@@ -1,3 +1,5 @@
+The configuration used to create an expert system with KnowledgeFinder is is called an instance. Currently we know of this inctances of KnowledgeFinder:
+
 * Literature and Information Management Environment (LIME) (DLR intern)
 * link:STRADA[STRADA II] (DLR intern)
 * https://github.com/KnowledgeFinder/knowledgefinder-config-example[Example configuration]
