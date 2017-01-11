@@ -2,5 +2,4 @@ To set up the whole KnowledgeFinder Project follow the following tutorials:
 
 * link:Prerequisites[Setup Prerequisites]
 * link:https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki/Setup[Setup Dataimport]
-* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Webservice-Get-Started[Setup Webservice]
-* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Portlet-Get-started[Setup Portlet]
+* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Setup[Setup Webapp]
