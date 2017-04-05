@@ -52,7 +52,7 @@ Complete documentation:
 * https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Webservice[KnowledgeFinder - Webservice]
 
 [[KnowledgeFinder-frontend]]
-* https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Frontend[KnowledgeFinder - Portlet]
+* https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Portlet[KnowledgeFinder - Portlet]
 
 * link:Instances[KnowledgeFinder - Instances]
 * link:Code-Guidelines[Code Guidelines]
