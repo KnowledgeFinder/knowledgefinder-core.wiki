@@ -9,7 +9,7 @@ Documentation
 
 * link:Administration-Documentation[Administration Documentation]
 
-* link:Developer-Documentaion[Developer Documentation]
+* link:Developer-Documentation[Developer Documentation]
 
 * link:User-Documentation[User Documentation]
 
