@@ -1,4 +1,4 @@
-This is the general user documentation for KnowledgeFinder. Here you can find the general information: 
+This is the general developer documentation for KnowledgeFinder. Here you can find the general information: 
 
 * link:Prerequisites[Developer Prerequisites]
 * link:Release-Number-Management[Release Number Management]
