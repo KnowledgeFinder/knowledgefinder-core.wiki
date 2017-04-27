@@ -38,16 +38,16 @@ The KnowledgeFinder backend runs on Linux and Windows. The frontend in Firefox, 
 * link:Licenses[Licenses]
 * link:Glossary[Glossary]
 
-=== Submodul Documentation
+=== Submodule Documentation
 
-* https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki[KnowledgeFinder - Dataimport] (submodul wiki)
-* https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Webservice[KnowledgeFinder - Webservice] (submodul wiki)
-* https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Portlet[KnowledgeFinder - Portlet] (submodul wiki)
+* https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki[KnowledgeFinder - Dataimport] (submodule wiki)
+* https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Webservice[KnowledgeFinder - Webservice] (submodule wiki)
+* https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Portlet[KnowledgeFinder - Portlet] (submodule wiki)
 
 === Administration Documentation
 
-* link:https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki/Administration-Documentation[Dataimport - Administration Documentation] (submodul wiki)
-* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Administration-Documentation[Webapp - Administration Documentation] (submodul wiki)
+* link:https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki/Administration-Documentation[Dataimport - Administration Documentation] (submodule wiki)
+* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Administration-Documentation[Webapp - Administration Documentation] (submodule wiki)
 
 === Developer Documentation
 
@@ -55,15 +55,15 @@ The KnowledgeFinder backend runs on Linux and Windows. The frontend in Firefox, 
 * link:Code-Guidelines[Code Guidelines]
 * link:Non-Functional-Requirements[Non Functional Requirements]
 * link:Prerequisites[Developer Prerequisites]
-* link:https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki/Developer-Documentation[Dataimport - Developer Documentation] (submodul wiki)
-* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Webservice-Developer-Documentation[Webservice - Developer Documentation] (submodul wiki)
-* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Portlet-Developer-Documentation[Portlet - Developer Documentation] (submodul wiki)
+* link:https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki/Developer-Documentation[Dataimport - Developer Documentation] (submodule wiki)
+* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Webservice-Developer-Documentation[Webservice - Developer Documentation] (submodule wiki)
+* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Portlet-Developer-Documentation[Portlet - Developer Documentation] (submodule wiki)
 
 === User Documentation
 
-* link:https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki/User-Documentation[Dataimport - User Documentation] (submodul wiki)
-* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Webservice-User-Documentation[Webservice - User Documentation] (submodul wiki)
-* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Portlet-User-Documentation[Portlet - User Documentation] (submodul wiki)
+* link:https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki/User-Documentation[Dataimport - User Documentation] (submodule wiki)
+* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Webservice-User-Documentation[Webservice - User Documentation] (submodule wiki)
+* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Portlet-User-Documentation[Portlet - User Documentation] (submodule wiki)
 
 == Publications
 
