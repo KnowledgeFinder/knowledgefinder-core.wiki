@@ -34,6 +34,7 @@ The KnowledgeFinder backend runs on Linux and Windows. The frontend in Firefox, 
 
 == Documentation:
 
+* link:Architectural-Overview[Architectural Overview]
 * link:Instances[KnowledgeFinder - Instances]
 * link:Licenses[Licenses]
 * link:Glossary[Glossary]
