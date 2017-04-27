@@ -1,17 +1,13 @@
-[[KnowledgeFinder-Subsystems]]
-Subsystems
-~~~~~~~~~~
+== Subsystems
 
 This project is divided in three modules to facilitate the adaptation
 and configuration for the differents instances and new requirements.
 
 * Dataimport
-* Portlet
+* Liferay Portlet
 * Liferay Webservice
 
-[[KnowledgeFinder-MainEnd-UserFeatures]]
-Main End-User Features
-~~~~~~~~~~~~~~~~~~~~~~
+== Main End-User Features
 
 The KnowledgeFinder project provides a base software which is
 adaptable to different use cases. It provides a list of features which
@@ -23,9 +19,7 @@ can be easily modified to fit the current need. The link:https://github.com/Know
 
 For more information see <<complete-documentation, Complete documentation>>
 
-[[Technology]]
-Technology
-~~~~~~~~~~
+== Technology
 
 This project is written in Java and JavaScript (Frontend). And uses the following frameworks:
 
@@ -38,29 +32,40 @@ For more information see the set up section in the development guides of the sub
 
 The KnowledgeFinder backend runs on Linux and Windows. The frontend in Firefox, Chrome and Opera.
 
-[[complete-documentation]]
-Complete documentation:
-~~~~~~~~~~~~~~~~~~~~~~~
-
-[[KnowledgeFinder-documentation]]
-* link:Documentation[KnowledgeFinder - Overview]
-
-[[KnowledgeFinder-data-import]]
-* https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki[KnowledgeFinder - Dataimport]
-
-[[KnowledgeFinder-liferay-webservice]]
-* https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Webservice[KnowledgeFinder - Webservice]
-
-[[KnowledgeFinder-frontend]]
-* https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Portlet[KnowledgeFinder - Portlet]
+== Documentation:
 
 * link:Instances[KnowledgeFinder - Instances]
-* link:Code-Guidelines[Code Guidelines]
-* link:Contribution[Contribution]
+* link:Licenses[Licenses]
+* link:Glossary[Glossary]
 
-[[KnowledgeFinder-Publications]]
-Publications
-~~~~~~~~~~~~
+=== Submodul Documentation
+
+* https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki[KnowledgeFinder - Dataimport] (submodul wiki)
+* https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Webservice[KnowledgeFinder - Webservice] (submodul wiki)
+* https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Portlet[KnowledgeFinder - Portlet] (submodul wiki)
+
+=== Administration Documentation
+
+* link:https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki/Administration-Documentation[Dataimport - Administration Documentation] (submodul wiki)
+* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Administration-Documentation[Webapp - Administration Documentation] (submodul wiki)
+
+=== Developer Documentation
+
+* link:Contribution[Contribution]
+* link:Code-Guidelines[Code Guidelines]
+* link:Non-Functional-Requirements[Non Functional Requirements]
+* link:Prerequisites[Developer Prerequisites]
+* link:https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki/Developer-Documentation[Dataimport - Developer Documentation] (submodul wiki)
+* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Webservice-Developer-Documentation[Webservice - Developer Documentation] (submodul wiki)
+* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Portlet-Developer-Documentation[Portlet - Developer Documentation] (submodul wiki)
+
+=== User Documentation
+
+* link:https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki/User-Documentation[Dataimport - User Documentation] (submodul wiki)
+* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Webservice-User-Documentation[Webservice - User Documentation] (submodul wiki)
+* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Portlet-User-Documentation[Portlet - User Documentation] (submodul wiki)
+
+== Publications
 
 * https://github.com/KnowledgeFinder/wiki-attachments/blob/master/KnowledgeFinder/LimaEfrain_Visualisierung_Spanish.pdf[Lima, Efrain: "Aplicación web para la visualización del
 conocimiento del Centro Aeroespacial Alemán", 2014] (Source of thesis and matching slides: https://github.com/efrain70)
