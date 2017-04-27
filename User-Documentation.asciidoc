@@ -1,7 +1,0 @@
-This is the general user documentation for KnowledgeFinder. Here you
-can find the general information. Further details can be found here:
-
-* link:https://github.com/KnowledgeFinder/knowledgefinder-dataimport/wiki/User-Documentation[Dataimport - User Documentation]
-* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Webservice-User-Documentation[Webservice - User Documentation]
-* link:https://github.com/KnowledgeFinder/knowledgefinder-webapp/wiki/Portlet-User-Documentation[Portlet - User Documentation]
-
