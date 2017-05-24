@@ -10,5 +10,5 @@ Projects License
 The project is published under the Apache License 2.0. The license text
 can be found at http://apache.org/licenses/LICENSE-2.0
 
-You can find used projects and their licenses in the notice file.
+You can find used projects and their licenses in the license wiki page of the subproject.
 
