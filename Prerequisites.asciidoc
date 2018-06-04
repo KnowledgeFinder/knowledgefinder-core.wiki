@@ -14,20 +14,14 @@ Installation of prerequisites
 [[java]]
 = Java
 
-NOTE: From http://lucene.apache.org/solr/4_8_1/SYSTEM_REQUIREMENTS.html:
-"__Apache Solr runs of Java 7 or greater, Java 8 is verified to be
-compatible and may bring some performance improvements. When using
-Oracle Java 7 or OpenJDK 7, be sure to not use the GA build 147 or
-update versions u40, u45 and u51! We recommend using u55 or later__."
+NOTE: From http://lucene.apache.org/solr/7_1_0/SYSTEM_REQUIREMENTS.html:
+"__Apache Solr runs on Java 8 or greater.__."
 
-WARNING: Please Note: For JDK 1.7.0 u55, u65 and u67, as well as JDK 1.8.0 u11
-and u20 the tests in dataimport throws the Error
-https://jira.codehaus.org/browse/GROOVY-6951[java.lang.VerifyError: Bad
-<init> method call from inside of a branch]. Use 1.7.0 u60 or 1.7.0 u72
-and greater or 1.8.0 u25 and greater. Another option to go around this
-is to use the VM argument "-noverify".
+WARNING: Please Note: For JDK 1.8.0 u11 and u20 the tests in dataimport throws the Error
+https://jira.codehaus.org/browse/GROOVY-6951[java.lang.VerifyError: Bad <init> method call from inside of a branch]. 
+Use 1.8.0 u25 and greater. Another option to go around this is to use the VM argument "-noverify".
 
-* Download and install the JDK 7 from link:http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html[here]
+* Download and install the JDK 8 from link:http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html[here]
 
 = Maven
 
