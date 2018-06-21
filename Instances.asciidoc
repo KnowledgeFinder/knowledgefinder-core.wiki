@@ -1,4 +1,4 @@
-The configuration used to create an expert system with KnowledgeFinder is is called an instance. Currently we know of this inctances of KnowledgeFinder:
+The configuration used to create an expert system with KnowledgeFinder is called an instance. Each instance has their own dataset and their metadata information. Currently the following possible instances are being used in KnowledgeFinder.
 
 * ResearchMine (DLR intern)
 * Literature and Information Management Environment (LIME) (DLR intern)

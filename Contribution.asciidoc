@@ -10,10 +10,10 @@ points
 ** You can just send a mail if you are on the list
 ** Sign up via: http://listserv.dlr.de/cgi-bin/wa?SUBED1=KnowledgeFinder&A=1
 * Help with the documentation
-* promote KnowledgeFinder
-* link to the project site
-* write bug reports
-* verify and update bug reports
+* Promote KnowledgeFinder
+* Link to the project site
+* Write bug reports
+* Verify and update bug reports
 
 == Contributing Code
 
@@ -29,8 +29,7 @@ improve it. To cite "Yonik Seeley's (Solr committer) Law of Patches"
 
 To set up your developing environment please see at the development
 documentation
-link:Developer-Documentation[KnowledgeFinder
-II - Developer Documentation]
+https://github.com/KnowledgeFinder/knowledgefinder-core/wiki#developer-documentation[KnowledgeFinder - Developer Documentation]
 
 == Making changes
 
