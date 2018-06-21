@@ -1,9 +1,9 @@
 ifdef::env-github[]
 :note-caption: :information_source:
-:warning-caption: :warning: 
+:warning-caption: :warning:
 endif::[]
 
-This is the general getting started section of the developer documentation for KnowledgeFinder. 
+This is the general getting started section of the developer documentation for KnowledgeFinder.
 
 Installation of prerequisites
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -14,15 +14,16 @@ Installation of prerequisites
 [[java]]
 = Java
 
-NOTE: From http://lucene.apache.org/solr/7_1_0/SYSTEM_REQUIREMENTS.html:
+NOTE: From http://lucene.apache.org/solr/7_3_0/SYSTEM_REQUIREMENTS.html:
 "__Apache Solr runs on Java 8 or greater.__."
 
 WARNING: Please Note: For JDK 1.8.0 u11 and u20 the tests in dataimport throws the Error
-https://jira.codehaus.org/browse/GROOVY-6951[java.lang.VerifyError: Bad <init> method call from inside of a branch]. 
+https://jira.codehaus.org/browse/GROOVY-6951[java.lang.VerifyError: Bad <init> method call from inside of a branch].
 Use 1.8.0 u25 and greater. Another option to go around this is to use the VM argument "-noverify".
 
 * Download and install the JDK 8 from link:http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html[here]
 
+[[maven]]
 = Maven
 
 * Maven is used to build the project and get its dependencies.
@@ -30,14 +31,15 @@ Use 1.8.0 u25 and greater. Another option to go around this is to use the VM arg
 current Eclipse release(Neon).
 * Download Maven from http://maven.apache.org/download.html[here]
 
+[[git]]
 = Git
 
-Git (VersionControllSystem) +
+Git (Version Control System) +
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 * Any tool to clone git projects (one is included in current release of
 eclipse(Neon))
-* clone the repository from our github at
+* Clone the repository from our github at
 https://github.com/KnowledgeFinder/knowledgefinder-core
-* you can import the projects in eclipse via the "Existing Maven
-project" wizard. Chose under Advanced the name pattern with <groupid>.<artifactid>
+* You can import the projects in eclipse via the "Existing Maven
+project" wizard. Choose [groupid].[artifactid] pattern under Advanced tab
