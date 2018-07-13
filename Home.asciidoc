@@ -1,3 +1,8 @@
+== KnowledgeFinder
+The Structure of KnowledgeFinder is developed in such a way that link:https://github.com/KnowledgeFinder/knowledgefinder-core[knowledgefinder-core] works as a parent repository and the rest of the repositories are all its submodules(Subsystems). Altogether it forms the whole KnowledgeFinder. Nevertheless, Each of the Subsystems have their own independent functionality and thus each subsystem is a project of its own.
+
+Thus, based on the requirements, Users can either clone the link:https://github.com/KnowledgeFinder/knowledgefinder-core[knowledgefinder-core] parent repository and use link:git-submodules[Git submodules] to set-up the whole KnowledgeFinder or work on individual subsystems as normal git repositories.
+
 == Subsystems
 
 This project is divided in three modules to facilitate the adaptation
