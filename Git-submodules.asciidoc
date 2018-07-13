@@ -3,9 +3,7 @@ ifdef::env-github[]
 :warning-caption: :warning:
 endif::[]
 
-= Git submodules
-
-For getting started, follow the documentation, but for an extensive explanation of how git submodules work, read this link:http://www.vogella.com/tutorials/GitSubmodules/article.html[Git Submodules Tutorial]
+For getting started, continue with the documentation, but for an extensive explanation of how git submodules work, read this link:http://www.vogella.com/tutorials/GitSubmodules/article.html[Git Submodules Tutorial]
 
 = Cloning parent and its submodules
 
