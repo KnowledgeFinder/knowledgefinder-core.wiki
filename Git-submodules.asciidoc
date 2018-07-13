@@ -3,6 +3,10 @@ ifdef::env-github[]
 :warning-caption: :warning:
 endif::[]
 
+:toc:
+:toc-placement!:
+toc::[]
+
 For getting started, continue with the documentation, but for an extensive explanation of how git submodules work, read this link:http://www.vogella.com/tutorials/GitSubmodules/article.html[Git Submodules Tutorial]
 
 = Cloning parent and its submodules
@@ -83,7 +87,7 @@ git push origin develop
 
 WARNING: It is recommended to update the parent repository, if and only if the changes are working fine with all other submodules. Also the `.gitmodules` file present in the branch of parent repository in which you commit has to be taken care of. As it may point to some other branch in the submodules. Updating the parent repository is best left to Moderators.
 
-= foreach submodule
+= 'foreach' submodule
 
 In order to apply a command to each submodule, use `git submodule foreach` command from the parent repository. For example to configure your git user-name in each repo,
 
