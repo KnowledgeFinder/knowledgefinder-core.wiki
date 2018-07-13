@@ -1,3 +1,8 @@
+ifdef::env-github[]
+:note-caption: :information_source:
+:warning-caption: :warning:
+endif::[]
+
 = Git submodules
 
 For getting started, follow the documentation, but for an extensive explanation of how git submodules work, read this link:http://www.vogella.com/tutorials/GitSubmodules/article.html[Git Submodules Tutorial]
@@ -77,7 +82,8 @@ git add knowledgefinder-dataimport
 git commit -m "parent repo updated with newfeature.md in dataimport"
 git push origin develop
 ```
-NOTE: It is recommended to update the parent repository, if and only if the changes are working fine with all other submodules. Also the `.gitmodules` file present in the branch of parent repository in which you commit has to be taken care of. As it may point to some other branch in the submodules. Updating the parent repository is best left to Moderators.
+
+WARNING: It is recommended to update the parent repository, if and only if the changes are working fine with all other submodules. Also the `.gitmodules` file present in the branch of parent repository in which you commit has to be taken care of. As it may point to some other branch in the submodules. Updating the parent repository is best left to Moderators.
 
 = foreach submodule
 
